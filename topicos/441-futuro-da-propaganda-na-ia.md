@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 A matéria da Digiday diz que a OpenAI está expandindo o piloto de anúncios no ChatGPT para novos mercados, incluindo **Reino Unido, Brasil, Japão, Coreia do Sul e México**.
 
@@ -22,34 +22,34 @@ Minha leitura: para o Brasil, isso sinaliza que o ChatGPT pode começar a se tor
 
 ---
 
-**INEMA** · 2026-05-10
+**ARCKHé AI** · 2026-05-10
 
 https://digiday.com/media-buying/expand-thoughtfully-openai-offers-chatgpt-ads-to-new-markets-including-the-u-k-brazil-and-japan/
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-05-10
+**ARCKHé AI** · 2026-05-10
 
 O piloto de anúncios teria começado em 9 de fevereiro de 2026. Segundo dados da AdClarity citados pela matéria, o gasto médio mensal com anúncios no ChatGPT estaria em torno de **US$ 109 milhões**, com potencial de chegar a **US$ 500 milhões ou mais**. Ainda assim, isso ficaria abaixo da meta de **US$ 2,5 bilhões** em receita publicitária projetada pela OpenAI para o fim de 2026.
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 developers.openai.com/commerce/specs/feed
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 https://chatgpt.com/pt-BR/merchants/
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 **Existem hoje (em ****2025/2026****) formulários reais na internet relacionados ao “cadastro de produtos e serviços para aparecer dentro do ecossistema da OpenAI/ChatGPT”, mas não são simples anúncios pagos como Google Ads**, e sim **programas específicos de integração para comerciantes e produtos.** 
 Aqui estão os caminhos *reais* que você encontrou quando procuramos no site oficial da OpenAI:
@@ -109,14 +109,14 @@ Basicamente é uma ferramenta para marketing? Ou gpt sem anúncios? Boiei
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHé AI** · 2026-01-18
 
 https://openai.com/pt-BR/index/our-approach-to-advertising-and-expanding-access/
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHé AI** · 2026-01-18
 
 diz
 
@@ -205,7 +205,7 @@ O autor afirma que:
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHé AI** · 2026-01-18
 
 ## 1. Introdução de anúncios no ChatGPT
 
@@ -350,7 +350,7 @@ Exemplo: em vez de “anúncio”, o modelo
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHé AI** · 2026-01-18
 
 O texto analisa como anúncios podem ser integrados ao ChatGPT e por que isso pode mudar profundamente a experiência do usuário e o ecossistema de IA. Embora o autor discorde da adoção de anúncios do ponto de vista do usuário, ele explora como isso poderia funcionar tecnicamente.
 

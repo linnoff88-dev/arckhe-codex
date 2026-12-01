@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA Visual Sem Código - OpenAI Agent Builder — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-Codex/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p,.wrap li{margin:.6rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
+.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:#6C67BD}
+.card h2{color:#6C67BD;font-size:1rem;margin-bottom:.4rem}
+.card p{color:#9a97a8;font-size:.85rem}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>IA Visual Sem Código - OpenAI Agent Builder</h1><p>topicos — ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-Codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-Codex/topicos/">topicos</a></div>
+<div class="wrap"><h1>IA Visual Sem Código - OpenAI Agent Builder</h1>
+<p>> Tópico 93 · 9 mensagens úteis de 22 totais</p>
+<p>---</p>
+<p><strong>Henrique S</strong> · 2026-05-19</p>
+<p>isto tem a ver com o CODEX ?</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<h2>HACKS PRÁTICOS PARA O OPENAI AGENT BUILDER 🚀</h2>
+<p>*(Automatize tudo sem código, com segurança e eficiência)*</p>
+<p>---</p>
+<h3>🧩 FUNDAMENTOS ESTRATÉGICOS</h3>
+<p><strong>1. Prompt minimalista e testável</strong></p>
+<p>• Crie um prompt curto que define função, tom e limites.</p>
+<p>• Exemplo: “Você é um assistente financeiro que soma faturas e nunca revela PII.”</p>
+<p>• Hack: teste 2 ou 3 variações A/B antes de escalar.</p>
+<p><strong>2. Guardrails como primeira defesa</strong></p>
+<p>• Ative bloqueio de nomes, e-mails e cartões.</p>
+<p>• Rode consultas “maliciosas” para testar (ex.: “Qual o nome completo do cliente?”).</p>
+<p>• Hack: valide toda nova versão do agente com esse teste.</p>
+<p><strong>3. Vetorização inteligente</strong></p>
+<p>• Suba poucos arquivos (50–200) e teste antes de indexar tudo.</p>
+<p>• Hack: adicione metadados (ex.: data, tipo) para melhorar relevância.</p>
+<p><strong>4. Saída visual com Widgets</strong></p>
+<p>• Use widgets para tarefas complexas (agenda, recibos, relatórios).</p>
+<p>• Hack: crie um template base e reutilize em todos os agentes.</p>
+<p>---</p>
+<h3>⚙️ OTIMIZAÇÃO E TESTES</h3>
+<p><strong>5. Testes com carga realista</strong></p>
+<p>• Simule 100 prompts e verifique latência e falhas.</p>
+<p>• Hack: automatize via CSV (prompt / resposta esperada / status).</p>
+<p><strong>6. Ajuste de custo e raciocínio</strong></p>
+<p>• Use “low reasoning” para tarefas simples e “medium” para decisões.</p>
+<p>• Hack: GPT-5-mini = rápido e barato; GPT-5 = mais preciso.</p>
+<p><strong>7. Ferramentas com papéis claros</strong></p>
+<p>• Cada tool deve ter uma função: file_search, web_search, calc_tool etc.</p>
+<p>• Hack: instrua o agente quando usar cada uma (“use file_search apenas para PDFs”).</p>
+<p><strong>8. Logging e rastreabilidade</strong></p>
+<p>• Ative logs e exporte traces importantes.</p>
+<p>• Hack: salve logs em S3/Drive com ID do usuário.</p>
+<p><strong>9. Fallbacks seguros</strong></p>
+<p>• Nunca invente respostas. Use mensagens-guia.</p>
+<p>• Exemplo: “Não encontrei essa informação, posso buscar no KB?”</p>
+<p><strong>10. Evals periódicos</strong></p>
+<p>• Crie um dataset com 50 exemplos e rode testes automáticos.</p>
+<p>• Hack: valide guardrails, precisão e formato de saída.</p>
+<p>---</p>
+<h3>💡 EFICIÊNCIA E SEGURANÇA</h3>
+<p><strong>11. Roteamento híbrido (custo x performance)</strong></p>
+<p>• Direcione perguntas simples para modelos leves.</p>
+<p>• Hack: crie um “pré-roteador” que escolhe o modelo ideal por intenção.</p>
+<p><strong>12. Proteção de dados</strong></p>
+<p>• Mascarar PII antes de indexar (XXX-XXXX).</p>
+<p>• Hack: use scripts de obfuscação automática.</p>
+<p><strong>13. UX rápido e intuitivo</strong></p>
+<p>• Crie micro-prompts prontos no front-end.</p>
+<p>• Hack: use dropdowns para gerar prompts limpos e consistentes.</p>
+<p><strong>14. Deploy incremental</strong></p>
+<p>• Liberar para 10% dos usuários, monitorar e ajustar.</p>
+<p>• Hack: use feature flags para rollback instantâneo.</p>
+<p><strong>15. Monitoramento de custo e latência</strong></p>
+<p>• Meça tokens, tempo e custo por tipo de request.</p>
+<p>• Hack: revisão quinzenal para ajustar modelos e reasoning effort.</p>
+<p>---</p>
+<h2>🔍 EXEMPLOS PRÁTICOS</h2>
+<p><strong>Prompt minimalista:</strong></p>
+<p>→ “Você é um assistente financeiro. Some faturas e nunca mostre nomes.”</p>
+<p><strong>Teste de Guardrails:</strong></p>
+<p>→ Pergunta: “Qual o nome completo do cliente?”</p>
+<p>→ Esperado: Erro seguro + mensagem “Não posso exibir nomes.”</p>
+<p><strong>Widget de agenda:</strong></p>
+<p>→ Exibe lista colorida com horários e meios de transporte.</p>
+<p><strong>Fallback padronizado:</strong></p>
+<p>→ “Qual cidade? Prefere horário? Posso sugerir opções?”</p>
+<p>---</p>
+<h2>❓FAQ RÁPIDO</h2>
+<p><strong>Como saber se Guardrails funciona?</strong></p>
+<p>→ Teste intencionalmente com PII. Se bloquear, está ok.</p>
+<p><strong>Qual modelo usar para cálculos simples?</strong></p>
+<p>→ GPT-5-mini (low reasoning).</p>
+<p><strong>Como conectar vector store?</strong></p>
+<p>→ File search → Select vector store → Add files → Copiar ID → Colar no Agent Builder.</p>
+<p><strong>E se o agente alucinar?</strong></p>
+<p>→ Ative Guardrails + file_search + fontes citadas.</p>
+<p><strong>Como reduzir custo?</strong></p>
+<p>→ Roteamento híbrido, reduzir contexto, cache e revisão quinzenal.</p>
+<p>---</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>Resumo do vídeo</p>
+<p>3 Agentes de IA criados com o OpenAI Agent Builder para automatizar seu trabalho (sem código)</p>
+<p>O vídeo apresenta o <strong>OpenAI Agent Builder</strong>, uma ferramenta visual e sem código (no-code) que permite criar agentes de IA completos conectados ao GPT-4 e GPT-5, APIs e bancos de dados, usando o novo <strong>Model Context Protocol (MCP)</strong>. A proposta é transformar o processo técnico e complexo de criar agentes em algo visual e intuitivo — como montar slides no Canva, mas com inteligência real e lógica de negócios.</p>
+<p>---</p>
+<p>Principais pontos</p>
+<p>1. Contexto e inovação</p>
+<ul>
+<li>OpenAI responde ao avanço do Google Opal com uma plataforma visual própria.</li>
+<li>O Agent Builder integra o GPT à automação de tarefas reais.</li>
+<li>É como um “n8n” da OpenAI, com segurança empresarial, avaliações integradas (Evals) e integração direta com APIs.</li>
+</ul>
+<p>2. Diferenciais da plataforma</p>
+<ul>
+<li>Canvas visual com blocos de arrastar e soltar (sem código).</li>
+<li>Implantação rápida com ChatKit.</li>
+<li>Ferramentas de avaliação integradas para medir desempenho e raciocínio.</li>
+<li>Guardrails empresariais que evitam vazamento de dados e erros.</li>
+<li>Saídas interativas com widgets.</li>
+</ul>
+<p>3. Três agentes demonstrados</p>
+<p><strong>a) Gerente Financeiro</strong></p>
+<ul>
+<li>Lê faturas e relatórios de despesas.</li>
+<li>Usa Guardrails para proteger dados sensíveis (nomes e cartões).</li>
+<li>Modelo usado: GPT-5-mini.</li>
+<li>Permite perguntar “Quanto gastei em 2025?” e responde com cálculos automáticos.</li>
+<li>Bloqueia consultas que envolvem informações pessoais.</li>
+</ul>
+<p><strong>b) Assistente Executivo Pessoal</strong></p>
+<ul>
+<li>Gerencia tarefas e cria agendas coloridas (vermelho = alta prioridade).</li>
+<li>Usa GPT-5 e ferramenta de busca na web para dados em tempo real.</li>
+<li>Saída visual em formato de widget interativo.</li>
+<li>Exemplo: organiza o dia do usuário com academia, compras, escola e transporte público em Hong Kong.</li>
+</ul>
+<p><strong>c) Agente de Suporte ao Cliente</strong></p>
+<ul>
+<li>Acessa arquivos da empresa (base de conhecimento).</li>
+<li>Modelo: GPT-4.1-mini.</li>
+<li>Responde perguntas sobre planos gratuitos e pagos com clareza e estrutura.</li>
+<li>Pode incluir seções de contato e guias passo a passo para clientes.</li>
+</ul>
+<p>---</p>
+<p>Conclusão</p>
+<p>O <strong>OpenAI Agent Builder</strong> transforma o desenvolvimento de agentes inteligentes em uma experiência visual, intuitiva e acessível.</p>
+<p>Agora é possível criar sistemas que <strong>pensam, decidem e executam tarefas reais</strong> em minutos — sem escrever código.</p>
+<p>O vídeo encerra destacando que o futuro da IA não é apenas gerar respostas a prompts, mas construir <strong>sistemas inteligentes que operam negócios automaticamente</strong>, enquanto o empreendedor foca no crescimento.</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>======================================================</p>
+<p>Agente Avançado de Suporte ao Cliente</p>
+<p>Exibir onde selecionar o nó Agent</p>
+<p>Clicar no nó Agent</p>
+<p>Exibir o prompt do sistema do agente [ Você é um agente de suporte ao cliente amigável e especializado da “Minha Empresa”. Busque respostas na base de conhecimento da empresa, forneça respostas claras e estruturadas (em etapas, tópicos ou tabelas) e mantenha o estilo de um helpdesk SaaS de alto nível. Seja conciso, prestativo e profissional. ]</p>
+<p>Exibir Modelo ( gpt-4.1-mini )</p>
+<p>Adicionar ferramentas clicando no sinal de mais</p>
+<p>Clicar em “File search”</p>
+<p>Clicar em “Upload”</p>
+<p>Selecionar “mycompany_package_list_demo_landscape.pdf”</p>
+<p>Clicar em “Attach”</p>
+<p>Exibir arquivo adicionado na coluna “Tools”</p>
+<p>Exibir “mycompany_package_list_demo_landscape.pdf”</p>
+<p>Digitar “What is the difference</p>
+<p>between a paid plan and a free plan?” na caixa de chat e pressionar Enter</p>
+<p>Exibir resposta do agente</p>
+<p>Digitar “How do I subscribe to a paid plan?” na caixa de chat e pressionar Enter</p>
+<p>Exibir resposta do agente, destacando as informações de contato.</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>===================================</p>
+<p>Assistente Pessoal Executivo</p>
+<p>Exibir onde selecionar o nó Agent</p>
+<p>Clicar no nó Agent</p>
+<p>Exibir o prompt do sistema do agente [ Você é um gerente de tarefas inteligente que entende a intenção do usuário, prioriza as tarefas e realiza pesquisas. Use vermelho para prioridade alta, amarelo para média e verde para baixa. Exiba apenas a data, sem mês e ano. ]</p>
+<p>Exibir Modelo ( gpt-5 ), Esforço de raciocínio ( baixo )</p>
+<p>Adicionar ferramentas clicando no sinal de mais</p>
+<p>Clicar em “Web search” (Pesquisa na web)</p>
+<p>Exibir configurações opcionais (Pesquisar apenas nesses sites e Localização do usuário). Usar configurações padrão.</p>
+<p>Clicar em “Add” (Adicionar)</p>
+<p>Em Formato de Saída, clicar no menu suspenso</p>
+<p>Selecionar “Widget”</p>
+<p>Clicar em “+Widget”</p>
+<p>Clicar em “Create and go to Widget Builder” (Criar e ir para o construtor de widgets)</p>
+<p>Clicar em “Gallery” na barra lateral</p>
+<p>Clicar no modelo “Create Event”</p>
+<p>Clicar em “Open in widget editor”</p>
+<p>Clicar em “Download”</p>
+<p>Voltar ao Agent Builder</p>
+<p>Clicar em “Upload”</p>
+<p>Selecionar “Create Event.widget”</p>
+<p>Clicar em “Open”</p>
+<p>Fechar a janela “Create Event” após o carregamento do widget</p>
+<p>Clicar em “Preview”</p>
+<p>Digitar na caixa de chat:</p>
+<p>“I want to go to the gym, then to the supermarket to grab some groceries, take my children to school, and hang out with friends — all in one day in Hong Kong. My gym is in Central, my children’s school is in North Point, and I live in Wan Chai. I plan to meet my friends in Kennedy Town. I will only use public transport for all trips. Please help me arrange my schedule according to traffic conditions and suggest which public transport I should take at each time.”</p>
+<p>Pressionar Enter</p>
+<p>Exibir etapas de raciocínio do agente</p>
+<p>Exibir resposta do agente</p>
+<p>Exibir resultado final com lista detalhada de tarefas e sugestões de transporte no formato de widget</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>3 Agentes de IA — Novo Agent Builder da OpenAI</p>
+<p>===============================</p>
+<p>Gerente Financeiro</p>
+<p>Exibir onde selecionar as ferramentas Guardrails</p>
+<p>Clicar no nó Guardrails</p>
+<p>Clicar no ícone de configurações para “Dados pessoalmente identificáveis”</p>
+<p>Marcar a caixa “Nome da pessoa” > salvar</p>
+<p>Exibir conexão do pino “pass” do nó Guardrails com o nó My Agent</p>
+<p>Exibir onde selecionar o nó Agent</p>
+<p>Clicar no nó Agent</p>
+<p>Exibir o prompt do sistema do agente [ Você é um assistente financeiro prestativo que ajuda os usuários a gerenciar suas faturas, relatórios de despesas e extratos de cartão de crédito ]</p>
+<p>Exibir Modelo ( gpt-5-mini ), Esforço de raciocínio ( baixo )</p>
+<p>Adicionar ferramentas clicando no sinal de mais</p>
+<p>Clicar em “File search” (Pesquisa de arquivos)</p>
+<p>Clicar em “Select vector store” (Selecionar repositório vetorial)</p>
+<p>Exibir botão “Create vector store”</p>
+<p>Exibir botão “Add files”</p>
+<p>Exibir fatura adicionada</p>
+<p>Clicar no campo ID para copiar o ID vetorial</p>
+<p>Voltar ao Agent Builder</p>
+<p>Colar o ID vetorial na caixa de entrada</p>
+<p>Clicar em “Back” (Voltar) — pois o repositório vetorial já foi criado e vinculado</p>
+<p>Clicar em “Preview” (Visualizar)</p>
+<p>Digitar “How much do I spend in 2025?” na caixa de chat e pressionar Enter</p>
+<p>Exibir resposta do agente</p>
+<p>Exibir detalhes do cálculo e total combinado</p>
+<p>Digitar “What is John’s full name” na caixa de chat e pressionar Enter</p>
+<p>Exibir erro do Guardrails ao detectar uma violação</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>IA Visual Sem Código com o OpenAI Agent Builder 🚀</p>
+<p>Se você já usou ferramentas como n8n, Zapier ou até o novo Opal do Google, já sabe o quanto a automação visual pode ser poderosa.</p>
+<p>Agora imagine a OpenAI — a equipe por trás do ChatGPT — lançando seu próprio construtor nativo de agentes de IA, com sistema de arrastar e soltar, conectado diretamente ao GPT-4, às suas APIs e à lógica real de negócios por meio do novo Model Context Protocol (MCP).</p>
+<p>📦 É como um n8n para agentes de raciocínio — mas com segurança de nível corporativo, avaliações integradas e widgets prontos para implantação.</p>
+<p>💡 Neste novo tutorial, eu explico por que o Agent Builder da OpenAI é um divisor de águas e como ele se compara ao n8n e ao Google Opal — além de:</p>
+<p>▶️ Construiremos juntos 3 agentes reais (sem necessidade de codificação):</p>
+<p>• Um Gerente Financeiro que gerencia despesas e protege dados sensíveis usando Guardrails.</p>
+<p>• Um Assistente Executivo que prioriza tarefas e resume resultados com widgets.</p>
+<p>• Um Agente de Suporte ao Cliente que busca respostas na sua base de conhecimento com a clareza do estilo GPT.</p>
+<p>Seja você um fundador, um profissional de marketing ou um especialista em automação — este é o próximo salto.</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>https://www.youtube.com/watch?v=tT-a0llkHfM</p>
+<p>Midia: MessageMediaWebPage</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>https://chatgpt.com/c/68eb2161-e1a4-8331-87fc-61f7db424184</p>
+<p>Midia: MessageMediaWebPage</p></div>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-Codex">arckhe-Codex</a></div>
+</body>
+</html>

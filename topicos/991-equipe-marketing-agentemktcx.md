@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 correta
 - registrar atividade no log
@@ -17,7 +17,7 @@ O jeito certo é pensar as**sim: primeiro você configura os arquivos do sistema
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 Você usa assim: **entra no Codex, cria um projeto, cola um prompt mestre pedindo para ele criar os arquivos do sistema, depois manda tarefas para cada agente.**
 
@@ -170,7 +170,7 @@ Regras:
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 O sistema deixa/cria vários **arquivos organizados dentro do projeto**, cada um com uma função específica:
 
@@ -205,7 +205,7 @@ Em resumo: O Codex monta uma estrutura completa de arquivos para a operação fu
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 Resultado final do sistema**
 O fluxo cria uma equipe de marketing com IA composta por pesquisa, estratégia, copy, dados e coordenação de campanha, tudo funcionando de forma integrada.
@@ -215,7 +215,7 @@ O Codex pode ser usado para montar uma equipe de marketing autônoma, capaz de r
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 **1. Atualização do Codex**
 O Codex deixou de ser apenas uma ferramenta de programação e passou a funcionar como uma plataforma para criar fluxos de trabalho com múltiplos agentes de IA.
@@ -281,7 +281,7 @@ O sistema não apenas executa tarefas, mas também registra falhas, inconsistên
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 Construa uma equipe completa de marketing com IA dentro do Codex
 
@@ -317,7 +317,7 @@ Este é um dos sistemas autônomos de IA mais práticos que já construí até a
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHé AI** · 2026-05-23
 
 https://chatgpt.com/c/6a11ecf7-01e8-8327-ac84-1dac2fa4a724
 Midia: MessageMediaWebPage

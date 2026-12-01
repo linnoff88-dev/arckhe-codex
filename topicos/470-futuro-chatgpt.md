@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 Aqui estão **os dados reais e atualizados da internet sobre o uso do ChatGPT em saúde**, com base em um relatório recente da **OpenAI** (janeiro de 2026):
 
@@ -64,13 +64,13 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 os Dados Acima sao do Chatgpt porem  dados externos mostram outras coisas
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 Atua como **tutor universal**, especialmente onde há escassez de professores.
 
@@ -108,7 +108,7 @@ Atua como **tutor universal**, especialmente onde há escassez de professores.
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 # Uso do ChatGPT: Análise Profunda por Ano e Comparação com Serviços Tradicionais (2022–2026)
 
@@ -238,7 +238,7 @@ Atua como **tutor universal**, especialmente onde há escassez de professores.
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 **“Consultas de saúde no ChatGPT por ano”**: o paper publica **mix por categorias e volumes agregados**, mas não traz (no trecho público mais citado) uma série anual específica “Health/Medical advice” equivalente a “consulta”. ([NBER][1])
 * **WAU 2026**: há reportagens recentes citando **800M+**, mas “o número exato do ano de 2026” muda rápido e nem sempre vem em comunicado oficial detalhado. ([WIRED][4])
@@ -261,7 +261,7 @@ Se você me disser **qual país você quer como referência “vida real”** (B
 
 ---
 
-**INEMA** · 2026-01-19
+**ARCKHé AI** · 2026-01-19
 
 ## 1) Uso do ChatGPT ao longo dos anos (crescimento)
 

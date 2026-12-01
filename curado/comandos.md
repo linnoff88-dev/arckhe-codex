@@ -1,4 +1,4 @@
-# Comandos Extraídos — INEMA.Codex
+# Comandos Extraídos — ARCKHé AI.Codex
 
 > 12 comandos únicos
 

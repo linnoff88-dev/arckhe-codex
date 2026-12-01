@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2025-10-18
+**ARCKHé AI** · 2025-10-18
 
 Aqui está o **passo a passo completo e atualizado** para instalar o **BMAD Method** localmente e integrá-lo ao **Codex (CLI ou Web)** — direto, funcional e conforme o documento oficial:
 

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criando e Atualizando GITHUB — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-Codex/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p,.wrap li{margin:.6rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
+.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}
+.card:hover{border-color:#6C67BD}
+.card h2{color:#6C67BD;font-size:1rem;margin-bottom:.4rem}
+.card p{color:#9a97a8;font-size:.85rem}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Criando e Atualizando GITHUB</h1><p>topicos — ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-Codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-Codex/topicos/">topicos</a></div>
+<div class="wrap"><h1>Criando e Atualizando GITHUB</h1>
+<p>> Tópico 118 · 1 mensagens úteis de 9 totais</p>
+<p>---</p>
+<p><strong>ARCKHé AI</strong> · 2025-10-12</p>
+<p>Se você estiver usando o <strong>Codex (OpenAI Codex CLI)</strong>, o processo é praticamente o mesmo do Claude Code, mas com <strong>alguns ajustes no terminal do Codex</strong>, pois ele já vem integrado ao GitHub em muitos casos.</p>
+<p>Aqui vai o passo a passo específico para <strong>atualizar um projeto Codex no GitHub</strong>:</p>
+<p>---</p>
+<h2>🧭 Passo a passo para atualizar um repositório no GitHub pelo Codex</h2>
+<h3>1. Abrir o terminal no Codex</h3>
+<p>No canto inferior da tela, clique em <strong>“Terminal”</strong> ou pressione</p>
+<p><code>Ctrl + ~</code> (Windows) ou <code>Cmd + ~</code> (Mac).</p>
+<p>---</p>
+<h3>2. Verificar se o repositório Git está conectado</h3>
+<p>Digite:</p>
+<pre>
+
+* Se aparecer algo como `origin https://github.com/...`, o repositório já está vinculado.
+* Se **não aparecer nada**, adicione o repositório do GitHub:
+
+</pre>
+<p>---</p>
+<h3>3. Adicionar as alterações</h3>
+<pre>
+
+---
+
+### 4. Criar o commit
+
+</pre>
+<p>Se for o primeiro commit e o Git avisar que não há autor configurado, defina com:</p>
+<pre>
+git config --global user.email &quot;seu_email@exemplo.com&quot;```
+
+Depois repita o commit.
+
+---
+
+### 5. Enviar para o GitHub
+
+Se for o **primeiro envio (push)**:
+
+</pre>
+<p>git push -u origin main<code>`</code></p>
+<p>Se já existir o repositório e branch configurados:</p>
+<pre>
+
+---
+
+### 6. (Opcional) Autenticação
+
+O Codex normalmente abre uma janela pedindo login no GitHub.
+Se não abrir automaticamente, autentique manualmente com:
+
+</pre>
+<p>Escolha:</p>
+<ul>
+<li><strong>GitHub.com</strong></li>
+<li><strong>HTTPS</strong></li>
+<li>E confirme a autenticação pelo navegador.</li>
+</ul>
+<p>---</p>
+<h3>7. Atualizações futuras</h3>
+<p>Da próxima vez que quiser enviar suas alterações, basta usar:</p>
+<pre>
+git commit -m &quot;melhorias no código&quot;
+git push```
+
+---
+
+### 8. Conferir no GitHub
+
+Depois do `git push`, acesse seu repositório em
+`https://github.com/seu_usuario/seu_repositorio`
+e confirme se os arquivos foram atualizados.
+
+</pre></div>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-Codex">arckhe-Codex</a></div>
+</body>
+</html>

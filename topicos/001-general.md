@@ -19,14 +19,14 @@ no codex alguém já utiliza algum método para evitar regressão, ou seja, vc p
 
 ---
 
-**INEMATLGrupo** · 2026-02-24
+**ARCKHé AITLGrupo** · 2026-02-24
 
 🎉 Bem-vindo(a) ao grupo, Mattheus!
 
 ✅ Você foi cadastrado automaticamente no sistema.
 
 ⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+👉 @ARCKHé AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situação
@@ -152,35 +152,35 @@ Alguém sabe me dizer como trabalhar comandos com dependência de privilégios s
 
 ---
 
-**INEMATLGrupo** · 2026-02-04
+**ARCKHé AITLGrupo** · 2026-02-04
 
 🎉 Bem-vindo(a) ao grupo, Armando!
 
 ✅ Você foi cadastrado automaticamente no sistema.
 
 ⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+👉 @ARCKHé AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situação
 
 ---
 
-**INEMATLGrupo** · 2026-02-01
+**ARCKHé AITLGrupo** · 2026-02-01
 
 🎉 Bem-vindo(a) ao grupo, Hicaro alves!
 
 ✅ Você foi cadastrado automaticamente no sistema.
 
 ⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+👉 @ARCKHé AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situação
 
 ---
 
-**INEMATLGrupo** · 2025-12-17
+**ARCKHé AITLGrupo** · 2025-12-17
 
 🎉 Bem-vindo(a) ao grupo, Rodrigo!
 
@@ -192,7 +192,7 @@ Use /status para verificar sua situação a qualquer momento.
 
 ---
 
-**INEMATLGrupo** · 2025-12-16
+**ARCKHé AITLGrupo** · 2025-12-16
 
 🎉 Bem-vindo(a) ao grupo, Rafael!
 
@@ -204,7 +204,7 @@ Use /status para verificar sua situação a qualquer momento.
 
 ---
 
-**INEMATLGrupo** · 2025-12-12
+**ARCKHé AITLGrupo** · 2025-12-12
 
 🎉 Bem-vindo(a) ao grupo, Tu!
 
@@ -216,7 +216,7 @@ Use /status para verificar sua situação a qualquer momento.
 
 ---
 
-**INEMATLGrupo** · 2025-12-12
+**ARCKHé AITLGrupo** · 2025-12-12
 
 🎉 Bem-vindo(a) ao grupo, Wesley!
 

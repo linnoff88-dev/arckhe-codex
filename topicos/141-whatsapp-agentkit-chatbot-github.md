@@ -4,21 +4,21 @@
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
 https://github.com/openai/openai-chatkit-starter-app
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
 https://platform.openai.com/agent-builder/edit?version=draft&workflow=wf_68ec965881ec8190870f6f3ad43e078f05ae0498013d73a7
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
 **Dá para usar só baixando o `download.zip`**, sem precisar usar Git nem comandos no terminal, mas há **duas coisinhas que precisam ser feitas direito** para tudo funcionar.
 Aqui vai o passo a passo **mais simples possível** 👇
@@ -30,7 +30,7 @@ Aqui vai o passo a passo **mais simples possível** 👇
 ### 1. Baixar o projeto
 
 1. Acesse:
-   [https://github.com/inematds/whatsapp-agentkit](https://github.com/inematds/whatsapp-agentkit)
+   [https://github.com/linnoff88-dev/whatsapp-agentkit](https://github.com/linnoff88-dev/whatsapp-agentkit)
 2. Clique em **Code → Download ZIP**
 3. Extraia o arquivo em uma pasta do seu computador (por exemplo, área de trabalho).
 
@@ -146,7 +146,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
 Com base no relatório **RELATORIO_SISTEMA.md**, segue o texto atualizado explicando **a nova solução do WhatsApp AgentKit**, com uma explicação clara de **como ela funciona, como instalar e como usar**:
 
@@ -191,7 +191,7 @@ Ele utiliza o **whatsapp-web.js** para comunicação em tempo real e o **AgentKi
 
 **1. Clonar o repositório**
 
-```git clone https://github.com/inematds/whatsapp-agentkit.git
+```git clone https://github.com/linnoff88-dev/whatsapp-agentkit.git
 cd whatsapp-agentkit```
 
 **2. Instalar dependências**
@@ -287,14 +287,14 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
-https://github.com/inematds/whatsapp-agentkit
+https://github.com/linnoff88-dev/whatsapp-agentkit
 Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-10-13
+**ARCKHé AI** · 2025-10-13
 
 https://chatgpt.com/c/68ec6d18-8554-8326-a653-1e17df130443
 Midia: MessageMediaWebPage

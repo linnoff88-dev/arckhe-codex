@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 changes
 
@@ -122,7 +122,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 ## 1. Para subagentes: você pede explicitamente no prompt
 
@@ -245,7 +245,7 @@ A skill deve revisar:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 Frontend.
 * Backend.
@@ -400,7 +400,7 @@ Essa é a nova habilidade central:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 mpreensível?
 * A IA alterou apenas o necessário?
@@ -571,7 +571,7 @@ Uma formação completa poderia ter estes módulos:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 s e hierarquia.
 5. Criar variações para desktop e mobile.
@@ -733,7 +733,7 @@ Checklist de revisão:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 # Codex Masterclass: Como Construir Produtos Completos com Agentes de IA
 
@@ -852,7 +852,7 @@ O processo pode ser:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 **É praticamente uma masterclass/tutorial completo**
 
@@ -873,7 +873,7 @@ Fluxo inteiro de criação de app com IA:
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 O ChatGPT 5.5 Codex como uma ferramenta de programação com IA muito forte para criar aplicativos completos, mesmo para quem não sabe programar. O exemplo central é a construção de um app de investimentos em ações, com interface, banco de dados, dados reais de mercado, portfólio salvo e material de marketing.
 
@@ -887,7 +887,7 @@ No final, o app já consegue salvar ações, registrar quantidade de cotas, calc
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHé AI** · 2026-05-14
 
 https://chatgpt.com/c/69f498b4-a660-832a-b0d7-66c853224a61
 Midia: MessageMediaWebPage

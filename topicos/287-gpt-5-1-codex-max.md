@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2025-11-20
+**ARCKHé AI** · 2025-11-20
 
 modelo que realmente pode substituir um dev júnior por um dia inteiro”.
 
@@ -29,7 +29,7 @@ A melhoria de 30% em eficiência de tokens = **25–40% de economia real** de cu
 
 ---
 
-**INEMA** · 2025-11-20
+**ARCKHé AI** · 2025-11-20
 
 **A OpenAI Acabou de Lançar o GPT-5.1-Codex-Max 24 Horas Depois de o Gemini 3 Reivindicar a Vitória 🚨**
 
@@ -124,7 +124,7 @@ O modelo foi treinado com *pull requests* reais do GitHub, revisões de código 
 
 ---
 
-**INEMA** · 2025-11-20
+**ARCKHé AI** · 2025-11-20
 
 https://chatgpt.com/c/691eb19d-9e58-8004-9a01-da33f1d23451
 Midia: MessageMediaWebPage

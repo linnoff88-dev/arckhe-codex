@@ -2,15 +2,16 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Basic Codex — From Zero to Advanced | INEMA.CLUB</title>
+<title>Basic Codex — From Zero to Advanced | ARCKHé AI</title>
 <meta content="Complete Codex CLI manual — from beginner to advanced. Installation, commands, skills, subagents, and real projects." name="description"/>
-<meta content="codexbasico" name="inema-course"/>
+<meta content="codexbasico" name="arckhe-course"/>
 <!-- ANTI-FOUC: PRIMEIRO no head, antes de tudo -->
 <script>
     try {
-      var p = JSON.parse(localStorage.getItem('inema.prefs') || '{}');
+      var p = JSON.parse(localStorage.getItem('arckhe.prefs') || '{}');
       if (p.dark === false) document.documentElement.classList.remove('dark');
       else document.documentElement.classList.add('dark');
       if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
@@ -23,11 +24,11 @@
       theme: {
         extend: {
           colors: {
-            'dark-900': '#0f172a',
-            'dark-800': '#1e293b',
+            'dark-900': '#0a0a14',
+            'dark-800': '#1a1a2e',
             'dark-700': '#334155',
             'dark-600': '#475569',
-            primary: '#FACC15',
+            primary: '#6C67BD',
           }
         }
       }
@@ -40,20 +41,20 @@
     html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
     html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
     html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-    html:not(.dark) .text-neutral-100 { color: #111827; }
+    html:not(.dark) .text-neutral-100 { color: #0a0a14; }
     html:not(.dark) .text-neutral-300 { color: #4b5563; }
     html:not(.dark) .text-neutral-400 { color: #6b7280; }
     html:not(.dark) .text-neutral-500 { color: #9ca3af; }
     html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     /* Light mode nav */
     html:not(.dark) nav { background-color: rgba(255,255,255,0.95) !important; border-bottom-color: #e5e7eb !important; }
     /* Remove gradients light mode */
     html:not(.dark) .from-amber-900\/30 { --tw-gradient-from: transparent; }
     html:not(.dark) .from-dark-800 { --tw-gradient-from: #f9fafb; }
     /* Amber accent light */
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: #fef3c7; }
     html:not(.dark) .border-amber-500\/30 { border-color: #fcd34d; }
     /* Dark borders suavizadas */
@@ -78,8 +79,8 @@
     /* Scroll margin */
     [id] { scroll-margin-top: 72px; }
   </style>
-<link href="https://inematds.github.io/codexbasico/basico.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/codexbasico/en/basico.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/codexbasico/es/basico.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../basico.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="basico.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/basico.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-Codex/basico.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-Codex/en/basico.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-Codex/es/basico.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="arckhe-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../basico.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="basico.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/basico.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <!-- ══════════════════════════════════════════
      NAV
 ══════════════════════════════════════════ -->
@@ -88,7 +89,7 @@
 <div class="flex items-center gap-3 min-w-0">
 <span class="text-primary font-black text-xl tracking-tight">Basic Codex</span>
 <span class="text-dark-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://linnoff88-dev.github.io/arckhe-Codex" target="_blank">ARCKHé AI</a>
 </div>
 <div class="flex items-center gap-2">
 <span class="text-xs text-neutral-400 hidden md:inline">Codex CLI</span>
@@ -119,7 +120,7 @@
 <span class="text-primary">Codex</span> Basic
         </h1>
 <p class="text-xl text-neutral-300 mb-2">From zero to advanced with OpenAI’s coding agent.</p>
-<p class="text-sm text-neutral-400 mb-8">Content extracted from the INEMA.Codex channel · Updated in May 2026</p>
+<p class="text-sm text-neutral-400 mb-8">Content extracted from the ARCKHé AI.Codex channel · Updated in May 2026</p>
 <div class="flex flex-wrap gap-3">
 <a class="px-5 py-2.5 rounded-xl bg-primary text-dark-900 font-bold text-sm hover:bg-yellow-300 transition" href="#basico">Get started now →</a>
 <a class="px-5 py-2.5 rounded-xl bg-dark-700 text-neutral-300 font-medium text-sm hover:bg-dark-600 transition border border-dark-600" href="https://t.me/c/3053650449/2" target="_blank">Telegram channel</a>
@@ -130,57 +131,57 @@
 <svg aria-label="Diagram: Codex orchestrating agents in parallel — installation, skills, subagents, and automation" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 520 300" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <lineargradient id="h-grad" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0" stop-color="#fbbf24"></stop><stop offset="1" stop-color="#f59e0b"></stop>
+<stop offset="0" stop-color="#AA85B1"></stop><stop offset="1" stop-color="#6C67BD"></stop>
 </lineargradient>
 <lineargradient id="h-gradc" x1="0" x2="1" y1="0" y2="1">
-<stop offset="0" stop-color="#38bdf8"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
+<stop offset="0" stop-color="#697B93"></stop><stop offset="1" stop-color="#0ea5e9"></stop>
 </lineargradient>
 <filter height="180%" id="h-glow" width="180%" x="-40%" y="-40%">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
 <femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge>
 </filter>
 <pattern height="32" id="h-grid" patternunits="userSpaceOnUse" width="32">
-<circle cx="1.3" cy="1.3" fill="#f59e0b" opacity="0.10" r="1.3"></circle>
+<circle cx="1.3" cy="1.3" fill="#6C67BD" opacity="0.10" r="1.3"></circle>
 </pattern>
 <marker id="h-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5">
-<path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"></path>
+<path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"></path>
 </marker>
 <marker id="h-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5">
-<path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path>
+<path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path>
 </marker>
 </defs>
 <!-- grid de fundo -->
 <rect fill="url(#h-grid)" height="300" width="520"></rect>
 <!-- nó central: Codex -->
 <rect fill="url(#h-grad)" filter="url(#h-glow)" height="52" rx="10" width="130" x="195" y="115"></rect>
-<text fill="#1c1917" font-size="11" font-weight="700" text-anchor="middle" x="260" y="136">⚡ CODEX CLI</text>
-<text fill="#78350f" font-size="9" text-anchor="middle" x="260" y="152">Central orchestrator</text>
+<text fill="#14141f" font-size="11" font-weight="700" text-anchor="middle" x="260" y="136">⚡ CODEX CLI</text>
+<text fill="#6C67BD" font-size="9" text-anchor="middle" x="260" y="152">Central orchestrator</text>
 <!-- conectores fan-out -->
-<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#fbbf24" stroke-width="1.8" x1="195" x2="125" y1="130" y2="70"></line>
-<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#fbbf24" stroke-width="1.8" x1="195" x2="80" y1="141" y2="150"></line>
-<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#fbbf24" stroke-width="1.8" x1="195" x2="125" y1="152" y2="230"></line>
-<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="395" y1="130" y2="70"></line>
-<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="440" y1="141" y2="150"></line>
-<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#38bdf8" stroke-width="1.8" x1="325" x2="395" y1="152" y2="230"></line>
+<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#AA85B1" stroke-width="1.8" x1="195" x2="125" y1="130" y2="70"></line>
+<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#AA85B1" stroke-width="1.8" x1="195" x2="80" y1="141" y2="150"></line>
+<line class="wf-a" marker-end="url(#h-ah)" opacity="0.5" stroke="#AA85B1" stroke-width="1.8" x1="195" x2="125" y1="152" y2="230"></line>
+<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#697B93" stroke-width="1.8" x1="325" x2="395" y1="130" y2="70"></line>
+<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#697B93" stroke-width="1.8" x1="325" x2="440" y1="141" y2="150"></line>
+<line class="wf-a" marker-end="url(#h-ahc)" opacity="0.5" stroke="#697B93" stroke-width="1.8" x1="325" x2="395" y1="152" y2="230"></line>
 <!-- nós filhos esquerda (amarelo) -->
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="100" x="50" y="42"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="58">📦 Installation</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#AA85B1" stroke-width="1.8" width="100" x="50" y="42"></rect>
+<text fill="#AA85B1" font-size="9" font-weight="600" text-anchor="middle" x="100" y="58">📦 Installation</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="100" y="72">npm + login</text>
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="90" x="20" y="128"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="65" y="144">⚙️ Config</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#AA85B1" stroke-width="1.8" width="90" x="20" y="128"></rect>
+<text fill="#AA85B1" font-size="9" font-weight="600" text-anchor="middle" x="65" y="144">⚙️ Config</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="65" y="158">flags + .toml</text>
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#fbbf24" stroke-width="1.8" width="100" x="50" y="208"></rect>
-<text fill="#fbbf24" font-size="9" font-weight="600" text-anchor="middle" x="100" y="224">🎯 Skills</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#AA85B1" stroke-width="1.8" width="100" x="50" y="208"></rect>
+<text fill="#AA85B1" font-size="9" font-weight="600" text-anchor="middle" x="100" y="224">🎯 Skills</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="100" y="238">SKILL.md + invoke</text>
 <!-- nós filhos direita (ciano) -->
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="370" y="42"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="58">🤖 Subagents</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#697B93" stroke-width="1.8" width="100" x="370" y="42"></rect>
+<text fill="#697B93" font-size="9" font-weight="600" text-anchor="middle" x="420" y="58">🤖 Subagents</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="420" y="72">parallel</text>
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="410" y="128"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="460" y="144">🌿 Worktrees</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#697B93" stroke-width="1.8" width="100" x="410" y="128"></rect>
+<text fill="#697B93" font-size="9" font-weight="600" text-anchor="middle" x="460" y="144">🌿 Worktrees</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="460" y="158">parallel git</text>
-<rect fill="#1e293b" height="38" opacity="0.9" rx="8" stroke="#38bdf8" stroke-width="1.8" width="100" x="370" y="208"></rect>
-<text fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" x="420" y="224">🔄 Automations</text>
+<rect fill="#1a1a2e" height="38" opacity="0.9" rx="8" stroke="#697B93" stroke-width="1.8" width="100" x="370" y="208"></rect>
+<text fill="#697B93" font-size="9" font-weight="600" text-anchor="middle" x="420" y="224">🔄 Automations</text>
 <text fill="#94a3b8" font-size="8" text-anchor="middle" x="420" y="238">CI/CD + schedule</text>
 <!-- label nível -->
 <text fill="#475569" font-size="9" text-anchor="middle" x="260" y="285">Beginner → Intermediate → Advanced</text>
@@ -846,10 +847,10 @@ Don't deploy without my approval.</pre>
 <div class="flex items-center gap-3">
 <span class="text-primary font-black text-lg">Basic Codex</span>
 <span class="text-dark-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://linnoff88-dev.github.io/arckhe-Codex" target="_blank">ARCKHé AI</a>
 </div>
-<p class="text-sm text-neutral-500 text-center">Content extracted from the channel <a class="text-amber-400 hover:text-amber-300" href="https://t.me/c/3053650449/2" target="_blank">INEMA.Codex</a> · 1002 messages · May 2026</p>
-<p class="text-xs text-neutral-600">GitHub Pages · <a class="hover:text-neutral-400" href="https://github.com/inematds/codexbasico" target="_blank">inematds/codexbasico</a></p>
+<p class="text-sm text-neutral-500 text-center">Content extracted from the channel <a class="text-amber-400 hover:text-amber-300" href="https://t.me/c/3053650449/2" target="_blank">ARCKHé AI.Codex</a> · 1002 messages · May 2026</p>
+<p class="text-xs text-neutral-600">GitHub Pages · <a class="hover:text-neutral-400" href="https://github.com/linnoff88-dev/arckhe-Codex" target="_blank">linnoff88-dev/codexbasico</a></p>
 </div>
 </footer>
 <script>
@@ -868,7 +869,7 @@ Don't deploy without my approval.</pre>
     const isDark = html.classList.toggle('dark');
     document.getElementById('icon-sun').classList.toggle('hidden', isDark);
     document.getElementById('icon-moon').classList.toggle('hidden', !isDark);
-    try { localStorage.setItem('inema.prefs', JSON.stringify({dark: isDark})); } catch(e){}
+    try { localStorage.setItem('arckhe.prefs', JSON.stringify({dark: isDark})); } catch(e){}
   }
 
   // Init theme icons

@@ -1,4 +1,4 @@
-# INEMA.Codex — Base de Conhecimento
+# ARCKHé AI.Codex — Base de Conhecimento
 
 > Canal: https://t.me/c/3053650449
 > Extração: 2026-05-26

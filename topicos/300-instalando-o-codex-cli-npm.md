@@ -4,7 +4,7 @@
 
 ---
 
-**INEMA** · 2026-03-29
+**ARCKHé AI** · 2026-03-29
 
 Se você quer parar de confirmar comandos toda hora no Codex CLI, use uma política de aprovação menos restritiva. 
 
@@ -47,13 +47,13 @@ Se você quer parar de confirmar comandos toda hora no Codex CLI, use uma polít
 
 ---
 
-**INEMA** · 2026-03-29
+**ARCKHé AI** · 2026-03-29
 
 ele vai gerar um link vc abre ele na tua maquina autentica, e ele vai pedir o condigo abaixo  e ai libera
 
 ---
 
-**INEMA** · 2026-03-29
+**ARCKHé AI** · 2026-03-29
 
 codex login --device-authth 
 
@@ -62,7 +62,7 @@ codex login --device-authth
 
 ---
 
-**INEMA** · 2026-03-29
+**ARCKHé AI** · 2026-03-29
 
 Run 'docker run --help' for more information
 nmaldaner@spark-922b:~/projetos/paperclip$   docker run --rm -it \
@@ -107,7 +107,7 @@ Successfully logged in
 
 ---
 
-**INEMA** · 2026-03-19
+**ARCKHé AI** · 2026-03-19
 
 No Codex CLI, o mais comum é usar:
 
@@ -167,7 +167,7 @@ Quero preparar um ambiente com múltiplas IAs, desde Claude Code, Codex , nano b
 
 ---
 
-**INEMA** · 2026-02-20
+**ARCKHé AI** · 2026-02-20
 
 npm install -g @openai/codex
 
@@ -176,7 +176,7 @@ sudo npm install -g @openai/codex
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 winget install --id Git.Git -e --source winget   
 
@@ -184,19 +184,19 @@ instale o git se vc nao tem  com admin do powershell
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 de direto ao repo  e la no final tem a chave, entao no inicio vai aparecer ela para copiar
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 https://github.com/settings/tokenshttps://github.com/settings/tokens
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 para usar  entre como CODEX 
 
@@ -206,7 +206,7 @@ entao  crie repositorio,  copie o link,  o usuario e o token
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 codex generate --model gpt-5.1-codex --prompt "Criar API Flask com 3 endpoints"
 
@@ -215,7 +215,7 @@ para mandar comando em linha ,  isso é bom para automação
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 codex chat
 
@@ -224,7 +224,7 @@ se quer bater papo
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 caso nao fez login pode tentar este comando
 
@@ -232,7 +232,7 @@ codex auth login
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 verifique  node -v  e npm -v
 
@@ -244,13 +244,13 @@ sudo npm install -g @openai/codex
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 Clique para instalar tambem as dependencias como por exemplo o phyton ...
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 A solução depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:
 
@@ -322,6 +322,6 @@ Midia: MessageMediaWebPage
 
 ---
 
-**INEMA** · 2025-11-21
+**ARCKHé AI** · 2025-11-21
 
 Instalando o Codex CLI - NPM

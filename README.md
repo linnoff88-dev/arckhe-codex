@@ -1,4 +1,4 @@
-[![arckhe-Codex — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-Codex/)
+[![arckhe-codex — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-codex/)
 
 # ARCKHé AI.Codex — Base de Conhecimento
 

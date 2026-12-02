@@ -4,105 +4,105 @@
 
 ---
 
-**ARCKHé AI** · 2026-05-23
+**ARCKHÉ AI** · 2026-05-23
 
 Equipe Marketing AgenteMKTcx
 https://t.me/c/3053650449/991
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 Codex Conheça 97%
 https://t.me/c/3053650449/934
 
 ---
 
-**ARCKHé AI** · 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 Projeto com ChatGPT 5.5 Codex
 https://t.me/c/3053650449/907
 
 ---
 
-**ARCKHé AI** · 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 Chatbot Whatsapp OenAI Kit
 https://t.me/c/3053650449/896
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 Futuro da IA - SAM e GREG
 https://t.me/c/3053650449/862
 
 ---
 
-**ARCKHé AI** · 2026-04-21
+**ARCKHÉ AI** · 2026-04-21
 
 Atualização IMAGENS do ChatGPT
 https://t.me/c/3053650449/793
 
 ---
 
-**ARCKHé AI** · 2026-01-18
+**ARCKHÉ AI** · 2026-01-18
 
 Futuro da Propaganda na IA
 https://t.me/c/3053650449/441
 
 ---
 
-**ARCKHé AI** · 2025-12-12
+**ARCKHÉ AI** · 2025-12-12
 
 Atualizando Codex GPT 5.2 
 https://t.me/c/3053650449/369
 
 ---
 
-**ARCKHé AI** · 2025-11-21
+**ARCKHÉ AI** · 2025-11-21
 
 Instalando o Codex CLI - NPM
 https://t.me/c/3053650449/300
 
 ---
 
-**ARCKHé AI** · 2025-11-20
+**ARCKHÉ AI** · 2025-11-20
 
 GPT-5.1-Codex-Max
 https://t.me/c/3053650449/287
 
 ---
 
-**ARCKHé AI** · 2025-10-18
+**ARCKHÉ AI** · 2025-10-18
 
 Instala o BMAD no Codex
 https://t.me/c/3053650449/193
 
 ---
 
-**ARCKHé AI** · 2025-10-13
+**ARCKHÉ AI** · 2025-10-13
 
 Whatsapp-AgentKit ChatBot GitHub
 https://t.me/c/3053650449/141
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 Criando e Atualizando GITHUB
 https://t.me/c/3053650449/118
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 IA Visual Sem Código - OpenAI Agent Builder
 https://t.me/c/3053650449/93
 
 ---
 
-**ARCKHé AI** · 2025-10-09
+**ARCKHÉ AI** · 2025-10-09
 
 **Como usar o Codex CLI para iniciantes
 **https://t.me/c/3053650449/14

@@ -4,6 +4,6 @@
 
 ---
 
-**ARCKHé AI** · 2025-12-12
+**ARCKHÉ AI** · 2025-12-12
 
 Atualizando Codex GPT 5.2

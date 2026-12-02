@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHé AI** · 2025-10-10
+**ARCKHÉ AI** · 2025-10-10
 
 [https://openai.com/chatgpt/search-product-discovery/](https://openai.com/chatgpt/search-product-discovery/)
 Midia: MessageMediaWebPage

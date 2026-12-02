@@ -10,14 +10,14 @@ https://pixverse.ai/pt/blog/10-must-install-openclaw-skills-for-developers
 
 ---
 
-**ARCKHé AI** · 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 https://github.com/pedroherpeto/Whatsapp-ChatKIT-OpenAi-ChatGPT
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2026-05-14
+**ARCKHÉ AI** · 2026-05-14
 
 **ZPRO WhatsApp Bot**
 Bot do WhatsApp integrado com ChatKit da OpenAI usando a biblioteca [whatsapp-web.js](https://wwebjs.dev/).**

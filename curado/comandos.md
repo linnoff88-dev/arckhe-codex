@@ -1,4 +1,4 @@
-# Comandos Extraídos — ARCKHé AI.Codex
+# Comandos Extraídos — ARCKHÉ AI.Codex
 
 > 12 comandos únicos
 

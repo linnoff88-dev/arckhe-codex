@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Processa conteúdo ARCKHé AI.Codex → codexbasico/
+ * Processa conteúdo ARCKHÉ AI.Codex → codexbasico/
  * Fonte: telegramtopicosindex/out2/3053650449/
  */
 
@@ -149,7 +149,7 @@ for (const m of allMsgs) {
   }
 }
 
-const linksContent = `# Links Únicos — ARCKHé AI.Codex\n\n> ${linkMap.size} links únicos extraídos\n\n`
+const linksContent = `# Links Únicos — ARCKHÉ AI.Codex\n\n> ${linkMap.size} links únicos extraídos\n\n`
   + [...linkMap.entries()].map(([url, info]) =>
       `- [${info.titulo.slice(0, 80) || url}](${url})\n  > Tópico: ${info.topico} · ${info.data}`
     ).join('\n\n');
@@ -172,7 +172,7 @@ for (const m of allMsgs) {
   }
 }
 
-const cmdsContent = `# Comandos Extraídos — ARCKHé AI.Codex\n\n> ${cmdSet.size} comandos únicos\n\n`
+const cmdsContent = `# Comandos Extraídos — ARCKHÉ AI.Codex\n\n> ${cmdSet.size} comandos únicos\n\n`
   + [...cmdSet].map(c => '```bash\n' + c + '\n```').join('\n\n');
 
 write(path.join(BASE_OUT, 'curado', 'comandos.md'), cmdsContent);
@@ -180,7 +180,7 @@ write(path.join(BASE_OUT, 'curado', 'comandos.md'), cmdsContent);
 // ---------------------------------------------------------------------------
 // Index principal
 // ---------------------------------------------------------------------------
-const indexContent = `# ARCKHé AI.Codex — Base de Conhecimento
+const indexContent = `# ARCKHÉ AI.Codex — Base de Conhecimento
 
 > Canal: https://t.me/c/3053650449
 > Extração: 2026-05-26

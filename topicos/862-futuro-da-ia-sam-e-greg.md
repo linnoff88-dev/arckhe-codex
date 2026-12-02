@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 virar genérico.
 
@@ -104,7 +104,7 @@ Para mim, a frase prática que resume tudo é:
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 Dá para tirar **muita coisa prática** dessa entrevista. O ponto principal é: a OpenAI está dizendo que a próxima fase não é “IA que responde perguntas”, mas **IA que executa tarefas, usa ferramentas, conhece contexto e trabalha como agente**.
 
@@ -219,7 +219,7 @@ Eles reconhecem que a IA ainda pode parecer “sem alma” em escrita, gosto e p
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 k
 
@@ -255,7 +255,7 @@ O tema central é que a OpenAI está mudando de uma empresa focada em modelos is
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 de capacidade computacional possível, embora possa trocar locais ou escolhas técnicas específicas.
 
@@ -323,7 +323,7 @@ Sam e Greg defendem que AGI não deve ser vitória de uma pessoa, empresa ou ide
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 26. Acesso à computação como justiça social
 
@@ -383,7 +383,7 @@ Sam rejeita a ideia de que a OpenAI estaria recuando em infraestrutura. Ele diz 
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 e o ser humano precisar se adaptar à linguagem da máquina, a máquina passará a se adaptar à intenção humana.
 
@@ -443,7 +443,7 @@ Sam apresenta cenários possíveis: um em que todos melhoram muito, mas a desigu
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 ## Resumo por tópicos
 
@@ -497,14 +497,14 @@ Greg defende que ler sobre IA pode parecer assustador ou abstrato, mas usar IA �
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 https://youtu.be/w-FneY8JsRo
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 https://chatgpt.com/c/6a011848-f2c8-8327-a294-d59b025d68ed
 Midia: MessageMediaWebPage

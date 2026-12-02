@@ -20,7 +20,7 @@ Com base de fados SQLite com ALM ativada tudo dentro do planejado.
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 emanalmente
 
@@ -72,7 +72,7 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 No Codex, esses nomes de agentes diversos existem, mas **não são todos botões separados**. Na prática, você cria e executa “agentes” de três jeitos:
 
@@ -213,7 +213,7 @@ Um **background agent** é um agente rodando em segundo plano enquanto você faz
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 As **skills globais** e **skills locais** se diferenciam pelo **lugar onde ficam salvas** e pelo **alcance de uso**.
 
@@ -320,7 +320,7 @@ A skill "atualizar dashboard de comentários do YouTube" deve ser local.```
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Uso de modelos e níveis de raciocíni
 
@@ -337,7 +337,7 @@ Alerta que usar “extra high” em tarefas simples pode gerar overengineering.
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Pets do Codex**
 
@@ -355,7 +355,7 @@ O pet pode ser trocado nas configurações de aparência.
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Personalidade do Codex**
 
@@ -374,7 +374,7 @@ Recomenda esse modo para trabalho produtivo.
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Side chat
 
@@ -391,7 +391,7 @@ Recomenda esse modo para trabalho produtivo.
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Comandos com / e referências com @**
 
@@ -411,7 +411,7 @@ Isso ajuda a apontar exatamente qual arquivo, ferramenta ou contexto o Codex dev
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 **Arquivo ****agents.md**
 
@@ -432,7 +432,7 @@ A comparação feita é com o arquivo **claude.md** usado no Claude Code. No Cod
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 contexto, arquivos, histórico e tarefas separados.
 
@@ -508,7 +508,7 @@ A extensão coloca o Codex dentro do editor, útil para trabalhar diretamente no
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 ## 1. O que é o Codex
 
@@ -619,13 +619,13 @@ Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 Codex Conheça 97%
 
 ---
 
-**ARCKHé AI** · 2026-05-15
+**ARCKHÉ AI** · 2026-05-15
 
 https://chatgpt.com/c/6a0680ee-2d78-832c-90c2-1cf70b92818c
 Midia: MessageMediaWebPage

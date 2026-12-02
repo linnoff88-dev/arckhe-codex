@@ -4,14 +4,14 @@
 
 ---
 
-**ARCKHé AI** · 2025-10-09
+**ARCKHÉ AI** · 2025-10-09
 
 https://www.youtube.com/watch?v=sLiVXlIlSBQ
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2025-10-09
+**ARCKHÉ AI** · 2025-10-09
 
 https://github.com/openai/openai-chatkit-starter-app
 Midia: MessageMediaWebPage

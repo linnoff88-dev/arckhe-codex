@@ -10,7 +10,7 @@ isto tem a ver com o CODEX ?
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 ## HACKS PRÁTICOS PARA O OPENAI AGENT BUILDER 🚀
 
@@ -130,7 +130,7 @@ isto tem a ver com o CODEX ?
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 Resumo do vídeo
 
@@ -190,7 +190,7 @@ O vídeo encerra destacando que o futuro da IA não é apenas gerar respostas a 
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 ======================================================
 
@@ -229,7 +229,7 @@ Exibir resposta do agente, destacando as informações de contato.
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 ===================================
 
@@ -292,7 +292,7 @@ Exibir resultado final com lista detalhada de tarefas e sugestões de transporte
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 3 Agentes de IA — Novo Agent Builder da OpenAI
 
@@ -351,7 +351,7 @@ Exibir erro do Guardrails ao detectar uma violação
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 IA Visual Sem Código com o OpenAI Agent Builder 🚀
 Se você já usou ferramentas como n8n, Zapier ou até o novo Opal do Google, já sabe o quanto a automação visual pode ser poderosa.
@@ -370,14 +370,14 @@ Seja você um fundador, um profissional de marketing ou um especialista em autom
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 https://www.youtube.com/watch?v=tT-a0llkHfM
 Midia: MessageMediaWebPage
 
 ---
 
-**ARCKHé AI** · 2025-10-12
+**ARCKHÉ AI** · 2025-10-12
 
 https://chatgpt.com/c/68eb2161-e1a4-8331-87fc-61f7db424184
 Midia: MessageMediaWebPage

@@ -1,66 +1,42 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projeto com ChatGPT 5.5 Codex — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p,.wrap li{margin:.6rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
-.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}
-.card:hover{border-color:#6C67BD}
-.card h2{color:#6C67BD;font-size:1rem;margin-bottom:.4rem}
-.card p{color:#9a97a8;font-size:.85rem}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>Projeto com ChatGPT 5.5 Codex</h1><p>topicos — ARCKHÉ AI</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div>
-<div class="wrap"><h1>Projeto com ChatGPT 5.5 Codex</h1>
-<p>> Tópico 907 · 9 mensagens úteis de 20 totais</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-14</p>
-<p>changes</p>
-<p>A saída deve ter:</p>
-<p>1. Resumo executivo</p>
-<p>2. Problemas críticos</p>
-<p>3. Problemas médios</p>
-<p>4. Melhorias opcionais</p>
-<p>5. Arquivos afetados</p>
-<p>6. Checklist final</p>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Projeto com ChatGPT 5.5 Codex — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:.5rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap li,.wrap p{margin:.6rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}.card:hover{border-color:#6c67bd}.card h2{color:#6c67bd;font-size:1rem;margin-bottom:.4rem}.card p{color:#9a97a8;font-size:.85rem}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>Projeto com ChatGPT 5.5 Codex</h1><p>topicos — ARCKHÉ AI</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div> <div class="wrap"><h1>Projeto com ChatGPT 5.5 Codex</h1> <p>> Tópico 907 · 9 mensagens úteis de 20 totais</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-14</p> <p>changes</p> <p>A saída deve ter:</p> <p>1. Resumo executivo</p> <p>2. Problemas críticos</p> <p>3. Problemas médios</p> <p>4. Melhorias opcionais</p> <p>5. Arquivos afetados</p> <p>6. Checklist final</p> <pre>
 ---
 
 ## 4. Onde salvar skills no projeto
 
 Para skills específicas de um repositório, o Codex procura em pastas como:
 
-</pre>
-<p>.agents/skills<code>`</code></p>
-<p>Por exemplo:</p>
-<pre>
+</pre> <p>.agents/skills<code>`</code></p> <p>Por exemplo:</p> <pre>
   .agents/
     skills/
       pr-review-agent/
@@ -70,24 +46,7 @@ Uma skill básica precisa ter um `SKILL.md` com `name` e `description`, além da
 
 Exemplo mínimo:
 
-</pre>
-<p>name: pr-review-agent</p>
-<p>description: Use esta skill quando o usuário pedir revisão de pull request, branch, diff ou código alterado. Revise segurança, testes, arquitetura, manutenção e riscos de regressão.</p>
-<p>---</p>
-<p>Ao revisar um PR:</p>
-<p>1. Leia o diff completo.</p>
-<p>2. Identifique arquivos alterados.</p>
-<p>3. Procure riscos de segurança.</p>
-<p>4. Procure testes ausentes.</p>
-<p>5. Avalie arquitetura e manutenção.</p>
-<p>6. Classifique achados por severidade.</p>
-<p>7. Sugira ações concretas.</p>
-<p>8. Finalize com um checklist.<code>`</code></p>
-<p>---</p>
-<h2>5. Como combinar subagentes + skills</h2>
-<p>Esse é o fluxo mais poderoso.</p>
-<p>Você pode pedir:</p>
-<pre>
+</pre> <p>name: pr-review-agent</p> <p>description: Use esta skill quando o usuário pedir revisão de pull request, branch, diff ou código alterado. Revise segurança, testes, arquitetura, manutenção e riscos de regressão.</p> <p>---</p> <p>Ao revisar um PR:</p> <p>1. Leia o diff completo.</p> <p>2. Identifique arquivos alterados.</p> <p>3. Procure riscos de segurança.</p> <p>4. Procure testes ausentes.</p> <p>5. Avalie arquitetura e manutenção.</p> <p>6. Classifique achados por severidade.</p> <p>7. Sugira ações concretas.</p> <p>8. Finalize com um checklist.<code>`</code></p> <p>---</p> <h2>5. Como combinar subagentes + skills</h2> <p>Esse é o fluxo mais poderoso.</p> <p>Você pode pedir:</p> <pre>
 
 Crie:
 - 1 subagente usando o foco de segurança
@@ -100,19 +59,7 @@ Depois consolide tudo em um relatório final sem duplicações.```
 
 Ou, para desenvolvimento:
 
-</pre>
-<p>Depois da análise, use a skill $implementation-plan para transformar os achados em um plano de execução com:</p>
-<ul>
-<li>arquivos a alterar</li>
-<li>ordem de implementação</li>
-<li>testes necessários</li>
-<li>riscos</li>
-<li>critério de pronto<code>`</code></li>
-</ul>
-<p>---</p>
-<h2>6. Fórmula de prompt ideal</h2>
-<p>Use sempre esta estrutura:</p>
-<pre>
+</pre> <p>Depois da análise, use a skill $implementation-plan para transformar os achados em um plano de execução com:</p> <ul> <li>arquivos a alterar</li> <li>ordem de implementação</li> <li>testes necessários</li> <li>riscos</li> <li>critério de pronto<code>`</code></li> </ul> <p>---</p> <h2>6. Fórmula de prompt ideal</h2> <p>Use sempre esta estrutura:</p> <pre>
 
 Divida o trabalho assim:
 1. Subagente A: [papel]
@@ -151,16 +98,7 @@ Midia: MessageMediaWebPage
 
 O Codex **não cria subagentes automaticamente**. Você precisa pedir com frases como:
 
-</pre>
-<p>Crie 3 subagentes:</p>
-<p>1. Um para revisar segurança.</p>
-<p>2. Um para encontrar falhas de teste.</p>
-<p>3. Um para revisar arquitetura e manutenção.</p>
-<p>Espere todos terminarem e depois consolide os achados em uma lista priorizada.<code>`</code></p>
-<p>A documentação chama isso de <strong>subagent workflow</strong>: um fluxo em que o Codex roda agentes paralelos e combina os resultados. Ela também diz que o gatilho é manual, com instruções como “spawn two agents”, “delegate this work in parallel” ou “use one agent per point”. ([OpenAI Developers][1])</p>
-<h3>Prompts prontos para usar no Codex</h3>
-<p>Para revisar código:</p>
-<pre>
+</pre> <p>Crie 3 subagentes:</p> <p>1. Um para revisar segurança.</p> <p>2. Um para encontrar falhas de teste.</p> <p>3. Um para revisar arquitetura e manutenção.</p> <p>Espere todos terminarem e depois consolide os achados em uma lista priorizada.<code>`</code></p> <p>A documentação chama isso de <strong>subagent workflow</strong>: um fluxo em que o Codex roda agentes paralelos e combina os resultados. Ela também diz que o gatilho é manual, com instruções como “spawn two agents”, “delegate this work in parallel” ou “use one agent per point”. ([OpenAI Developers][1])</p> <h3>Prompts prontos para usar no Codex</h3> <p>Para revisar código:</p> <pre>
 
 Crie:
 - 1 subagente para segurança
@@ -178,18 +116,7 @@ Depois, espere todos terminarem e consolide o resultado em:
 
 Para construir uma feature:
 
-</pre>
-<p>Crie:</p>
-<ul>
-<li>1 subagente para mapear a arquitetura atual</li>
-<li>1 subagente para planejar o frontend</li>
-<li>1 subagente para planejar backend/API</li>
-<li>1 subagente para definir testes</li>
-</ul>
-<p>Antes de escrever código, espere todos retornarem.</p>
-<p>Depois consolide o plano final e implemente apenas após essa consolidação.<code>`</code></p>
-<p>Para pesquisar antes de codar:</p>
-<pre>
+</pre> <p>Crie:</p> <ul> <li>1 subagente para mapear a arquitetura atual</li> <li>1 subagente para planejar o frontend</li> <li>1 subagente para planejar backend/API</li> <li>1 subagente para definir testes</li> </ul> <p>Antes de escrever código, espere todos retornarem.</p> <p>Depois consolide o plano final e implemente apenas após essa consolidação.<code>`</code></p> <p>Para pesquisar antes de codar:</p> <pre>
 
 Crie:
 - 1 subagente para procurar componentes existentes
@@ -213,17 +140,11 @@ Existem duas formas de usar:
 
 No Codex CLI/IDE, você pode rodar:
 
-</pre>
-<p>Ou mencionar uma skill com <code>$</code>:</p>
-<pre>
+</pre> <p>Ou mencionar uma skill com <code>$</code>:</p> <pre>
 
 Ou:
 
-</pre>
-<p>A documentação diz que, no CLI/IDE, você pode usar <code>/skills</code> ou digitar <code>$</code> para mencionar uma skill. ([OpenAI Developers][2])</p>
-<h3>B. Invocação implícita</h3>
-<p>Você simplesmente descreve a tarefa, e o Codex escolhe a skill quando a descrição da skill combina com o pedido:</p>
-<pre>
+</pre> <p>A documentação diz que, no CLI/IDE, você pode usar <code>/skills</code> ou digitar <code>$</code> para mencionar uma skill. ([OpenAI Developers][2])</p> <h3>B. Invocação implícita</h3> <p>Você simplesmente descreve a tarefa, e o Codex escolhe a skill quando a descrição da skill combina com o pedido:</p> <pre>
 
 Se existir uma skill de landing page bem descrita, o Codex pode ativá-la sozinho. Isso depende muito do campo `description` da skill. ([OpenAI Developers][2])
 
@@ -233,10 +154,7 @@ Se existir uma skill de landing page bem descrita, o Codex pode ativá-la sozinh
 
 O jeito mais direto é chamar:
 
-</pre>
-<p>Depois você explica o que a skill deve fazer, quando deve ser usada e se ela precisa só de instruções ou também de scripts. ([OpenAI Developers][2])</p>
-<p>Exemplo:</p>
-<pre>
+</pre> <p>Depois você explica o que a skill deve fazer, quando deve ser usada e se ela precisa só de instruções ou também de scripts. ([OpenAI Developers][2])</p> <p>Exemplo:</p> <pre>
 $skill-creator
 
 Crie uma skill chamada pr-review-agent.
@@ -446,172 +364,11 @@ O ciclo correto é:
 
 Prompt útil:
 
-</pre>
-<p>1. Você entendeu a tarefa.</p>
-<p>2. Implementou apenas o necessário.</p>
-<p>3. Rodou lint.</p>
-<p>4. Rodou testes.</p>
-<p>5. Rodou build.</p>
-<p>6. Testou no navegador quando aplicável.</p>
-<p>7. Explicou os arquivos alterados.</p>
-<p>8. Listou riscos ou pendências.<code>`</code></p>
-<p>Esse tipo de comando força o agente a trabalhar como um desenvolvedor mais responsável.</p>
-<p>---</p>
-<h2>9. Do prompt improvisado ao processo profissional</h2>
-<p>Um erro comum é pedir algo muito genérico:</p>
-<pre>
+</pre> <p>1. Você entendeu a tarefa.</p> <p>2. Implementou apenas o necessário.</p> <p>3. Rodou lint.</p> <p>4. Rodou testes.</p> <p>5. Rodou build.</p> <p>6. Testou no navegador quando aplicável.</p> <p>7. Explicou os arquivos alterados.</p> <p>8. Listou riscos ou pendências.<code>`</code></p> <p>Esse tipo de comando força o agente a trabalhar como um desenvolvedor mais responsável.</p> <p>---</p> <h2>9. Do prompt improvisado ao processo profissional</h2> <p>Um erro comum é pedir algo muito genérico:</p> <pre>
 
 Um pedido melhor seria:
 
-</pre>
-<p>1. Analise a estrutura atual do projeto.</p>
-<p>2. Proponha um plano curto.</p>
-<p>3. Identifique componentes reutilizáveis.</p>
-<p>4. Implemente a interface.</p>
-<p>5. Garanta responsividade.</p>
-<p>6. Trate estados de carregamento e erro.</p>
-<p>7. Rode lint e build.</p>
-<p>8. Teste visualmente no navegador.</p>
-<p>9. Entregue um resumo do que foi alterado.<code>`</code></p>
-<p>A diferença é enorme. O primeiro prompt pede uma entrega. O segundo define um processo.</p>
-<p>Com agentes de IA, processo é mais importante que inspiração.</p>
-<p>---</p>
-<h2>10. Automations: agentes trabalhando em ciclos</h2>
-<p>As automações permitem que agentes executem tarefas recorrentes.</p>
-<p>Exemplos para desenvolvimento:</p>
-<ul>
-<li>Revisar commits diariamente.</li>
-<li>Procurar bugs recentes.</li>
-<li>Verificar dependências desatualizadas.</li>
-<li>Rodar testes em ciclos.</li>
-<li>Procurar código morto.</li>
-<li>Gerar changelog semanal.</li>
-<li>Revisar performance.</li>
-<li>Monitorar erros.</li>
-<li>Criar relatório de progresso.</li>
-<li>Sugerir melhorias no backlog.</li>
-</ul>
-<p>Exemplos para negócios:</p>
-<ul>
-<li>Monitorar concorrentes.</li>
-<li>Gerar ideias de conteúdo.</li>
-<li>Preparar posts semanais.</li>
-<li>Revisar feedbacks de usuários.</li>
-<li>Atualizar documentação.</li>
-<li>Gerar relatórios de mercado.</li>
-<li>Criar roteiros de lançamento.</li>
-<li>Organizar tarefas da semana.</li>
-</ul>
-<p>A automação muda o papel da IA: ela deixa de ser apenas uma ferramenta acionada manualmente e passa a funcionar como um sistema recorrente de apoio.</p>
-<p>---</p>
-<h2>11. Marketing e lançamento do produto</h2>
-<p>Um produto feito com IA não termina no código.</p>
-<p>A masterclass também pode ensinar como criar o pacote de lançamento:</p>
-<ul>
-<li>Nome do produto.</li>
-<li>Posicionamento.</li>
-<li>Landing page.</li>
-<li>Vídeo de apresentação.</li>
-<li>Posts para redes sociais.</li>
-<li>E-mails de lançamento.</li>
-<li>Demonstração interativa.</li>
-<li>Onboarding.</li>
-<li>Documentação para usuários.</li>
-<li>Página de preços.</li>
-<li>FAQ.</li>
-<li>Roadmap público.</li>
-</ul>
-<p>Esse é um diferencial forte porque conecta desenvolvimento com resultado de negócio.</p>
-<p>O objetivo não é apenas criar um app. É criar algo apresentável, publicável e vendável.</p>
-<p>---</p>
-<h2>12. Estrutura completa de uma masterclass</h2>
-<p>Uma formação completa poderia ter estes módulos:</p>
-<h3>Módulo 1 — Fundamentos</h3>
-<ul>
-<li>O que é desenvolvimento com agentes.</li>
-<li>Diferença entre chat, IDE, terminal e cloud.</li>
-<li>Como pensar como diretor de agentes.</li>
-<li>Como dividir tarefas.</li>
-</ul>
-<h3>Módulo 2 — Setup profissional</h3>
-<ul>
-<li>Estrutura do projeto.</li>
-<li>GitHub.</li>
-<li>Variáveis de ambiente.</li>
-<li>Comandos de teste.</li>
-<li>Instruções do projeto.</li>
-<li>Permissões e segurança.</li>
-</ul>
-<h3>Módulo 3 — Design com IA</h3>
-<ul>
-<li>Geração de interfaces.</li>
-<li>Escolha de identidade visual.</li>
-<li>Componentização.</li>
-<li>Responsividade.</li>
-<li>Dark mode.</li>
-<li>Layouts de dashboard.</li>
-</ul>
-<h3>Módulo 4 — Construção full-stack</h3>
-<p>*</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-14</p>
-<p>s e hierarquia.</p>
-<p>5. Criar variações para desktop e mobile.</p>
-<p>6. Transformar o design em componentes reais.</p>
-<p>7. Ajustar a interface com feedback visual.</p>
-<p>Esse método evita que o projeto comece como um amontoado de telas improvisadas. Primeiro se define a experiência, depois se constrói o código.</p>
-<p>---</p>
-<h3>Módulo 4 — Construção full-stack</h3>
-<p>Depois do design, vem a construção completa do produto.</p>
-<p>A masterclass deve ensinar como criar:</p>
-<ul>
-<li>Frontend.</li>
-<li>Backend.</li>
-<li>Banco de dados.</li>
-<li>Autenticação.</li>
-<li>Sistema de usuários.</li>
-<li>Painéis internos.</li>
-<li>Integração com APIs.</li>
-<li>Persistência de dados.</li>
-<li>Tratamento de erros.</li>
-<li>Estados de carregamento.</li>
-<li>Validação de formulários.</li>
-<li>Deploy final.</li>
-</ul>
-<p>Aqui o foco é mostrar que o Codex não serve apenas para criar uma tela bonita. Ele pode ajudar em toda a estrutura de um produto real.</p>
-<p>---</p>
-<h2>4. Trabalhando com vários agentes ao mesmo tempo</h2>
-<p>Uma das partes mais poderosas do processo é usar múltiplos agentes em paralelo.</p>
-<p>Em vez de pedir tudo para um único agente, você pode dividir o trabalho:</p>
-<ul>
-<li>Um agente cria o frontend.</li>
-<li>Outro estrutura o banco de dados.</li>
-<li>Outro pesquisa APIs.</li>
-<li>Outro escreve a documentação.</li>
-<li>Outro testa a aplicação.</li>
-<li>Outro cria a landing page.</li>
-<li>Outro prepara conteúdo de lançamento.</li>
-</ul>
-<p>Isso acelera muito o desenvolvimento, mas exige organização.</p>
-<p>Boas práticas:</p>
-<ul>
-<li>Dê uma tarefa clara para cada agente.</li>
-<li>Evite que dois agentes mexam no mesmo arquivo ao mesmo tempo.</li>
-<li>Use branches separadas quando possível.</li>
-<li>Peça um plano antes da implementação.</li>
-<li>Exija resumo do que foi alterado.</li>
-<li>Rode testes antes de aceitar mudanças.</li>
-<li>Revise o código antes de consolidar.</li>
-<li>Tenha um agente coordenador ou uma pessoa responsável pela integração final.</li>
-</ul>
-<p>A lógica é simples:</p>
-<p>> Agentes paralelos aumentam velocidade, mas sem coordenação podem gerar caos.</p>
-<p>---</p>
-<h2>5. O arquivo de instruções do projeto</h2>
-<p>Todo projeto sério com IA precisa de um manual interno de comportamento.</p>
-<p>Esse arquivo deve explicar ao agente como trabalhar naquele projeto.</p>
-<p>Exemplo:</p>
-<pre>
+</pre> <p>1. Analise a estrutura atual do projeto.</p> <p>2. Proponha um plano curto.</p> <p>3. Identifique componentes reutilizáveis.</p> <p>4. Implemente a interface.</p> <p>5. Garanta responsividade.</p> <p>6. Trate estados de carregamento e erro.</p> <p>7. Rode lint e build.</p> <p>8. Teste visualmente no navegador.</p> <p>9. Entregue um resumo do que foi alterado.<code>`</code></p> <p>A diferença é enorme. O primeiro prompt pede uma entrega. O segundo define um processo.</p> <p>Com agentes de IA, processo é mais importante que inspiração.</p> <p>---</p> <h2>10. Automations: agentes trabalhando em ciclos</h2> <p>As automações permitem que agentes executem tarefas recorrentes.</p> <p>Exemplos para desenvolvimento:</p> <ul> <li>Revisar commits diariamente.</li> <li>Procurar bugs recentes.</li> <li>Verificar dependências desatualizadas.</li> <li>Rodar testes em ciclos.</li> <li>Procurar código morto.</li> <li>Gerar changelog semanal.</li> <li>Revisar performance.</li> <li>Monitorar erros.</li> <li>Criar relatório de progresso.</li> <li>Sugerir melhorias no backlog.</li> </ul> <p>Exemplos para negócios:</p> <ul> <li>Monitorar concorrentes.</li> <li>Gerar ideias de conteúdo.</li> <li>Preparar posts semanais.</li> <li>Revisar feedbacks de usuários.</li> <li>Atualizar documentação.</li> <li>Gerar relatórios de mercado.</li> <li>Criar roteiros de lançamento.</li> <li>Organizar tarefas da semana.</li> </ul> <p>A automação muda o papel da IA: ela deixa de ser apenas uma ferramenta acionada manualmente e passa a funcionar como um sistema recorrente de apoio.</p> <p>---</p> <h2>11. Marketing e lançamento do produto</h2> <p>Um produto feito com IA não termina no código.</p> <p>A masterclass também pode ensinar como criar o pacote de lançamento:</p> <ul> <li>Nome do produto.</li> <li>Posicionamento.</li> <li>Landing page.</li> <li>Vídeo de apresentação.</li> <li>Posts para redes sociais.</li> <li>E-mails de lançamento.</li> <li>Demonstração interativa.</li> <li>Onboarding.</li> <li>Documentação para usuários.</li> <li>Página de preços.</li> <li>FAQ.</li> <li>Roadmap público.</li> </ul> <p>Esse é um diferencial forte porque conecta desenvolvimento com resultado de negócio.</p> <p>O objetivo não é apenas criar um app. É criar algo apresentável, publicável e vendável.</p> <p>---</p> <h2>12. Estrutura completa de uma masterclass</h2> <p>Uma formação completa poderia ter estes módulos:</p> <h3>Módulo 1 — Fundamentos</h3> <ul> <li>O que é desenvolvimento com agentes.</li> <li>Diferença entre chat, IDE, terminal e cloud.</li> <li>Como pensar como diretor de agentes.</li> <li>Como dividir tarefas.</li> </ul> <h3>Módulo 2 — Setup profissional</h3> <ul> <li>Estrutura do projeto.</li> <li>GitHub.</li> <li>Variáveis de ambiente.</li> <li>Comandos de teste.</li> <li>Instruções do projeto.</li> <li>Permissões e segurança.</li> </ul> <h3>Módulo 3 — Design com IA</h3> <ul> <li>Geração de interfaces.</li> <li>Escolha de identidade visual.</li> <li>Componentização.</li> <li>Responsividade.</li> <li>Dark mode.</li> <li>Layouts de dashboard.</li> </ul> <h3>Módulo 4 — Construção full-stack</h3> <p>*</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-14</p> <p>s e hierarquia.</p> <p>5. Criar variações para desktop e mobile.</p> <p>6. Transformar o design em componentes reais.</p> <p>7. Ajustar a interface com feedback visual.</p> <p>Esse método evita que o projeto comece como um amontoado de telas improvisadas. Primeiro se define a experiência, depois se constrói o código.</p> <p>---</p> <h3>Módulo 4 — Construção full-stack</h3> <p>Depois do design, vem a construção completa do produto.</p> <p>A masterclass deve ensinar como criar:</p> <ul> <li>Frontend.</li> <li>Backend.</li> <li>Banco de dados.</li> <li>Autenticação.</li> <li>Sistema de usuários.</li> <li>Painéis internos.</li> <li>Integração com APIs.</li> <li>Persistência de dados.</li> <li>Tratamento de erros.</li> <li>Estados de carregamento.</li> <li>Validação de formulários.</li> <li>Deploy final.</li> </ul> <p>Aqui o foco é mostrar que o Codex não serve apenas para criar uma tela bonita. Ele pode ajudar em toda a estrutura de um produto real.</p> <p>---</p> <h2>4. Trabalhando com vários agentes ao mesmo tempo</h2> <p>Uma das partes mais poderosas do processo é usar múltiplos agentes em paralelo.</p> <p>Em vez de pedir tudo para um único agente, você pode dividir o trabalho:</p> <ul> <li>Um agente cria o frontend.</li> <li>Outro estrutura o banco de dados.</li> <li>Outro pesquisa APIs.</li> <li>Outro escreve a documentação.</li> <li>Outro testa a aplicação.</li> <li>Outro cria a landing page.</li> <li>Outro prepara conteúdo de lançamento.</li> </ul> <p>Isso acelera muito o desenvolvimento, mas exige organização.</p> <p>Boas práticas:</p> <ul> <li>Dê uma tarefa clara para cada agente.</li> <li>Evite que dois agentes mexam no mesmo arquivo ao mesmo tempo.</li> <li>Use branches separadas quando possível.</li> <li>Peça um plano antes da implementação.</li> <li>Exija resumo do que foi alterado.</li> <li>Rode testes antes de aceitar mudanças.</li> <li>Revise o código antes de consolidar.</li> <li>Tenha um agente coordenador ou uma pessoa responsável pela integração final.</li> </ul> <p>A lógica é simples:</p> <p>> Agentes paralelos aumentam velocidade, mas sem coordenação podem gerar caos.</p> <p>---</p> <h2>5. O arquivo de instruções do projeto</h2> <p>Todo projeto sério com IA precisa de um manual interno de comportamento.</p> <p>Esse arquivo deve explicar ao agente como trabalhar naquele projeto.</p> <p>Exemplo:</p> <pre>
 
 Este projeto é um app financeiro para acompanhar investimentos, carteira de ativos, gráficos, notícias e análise de empresas.
 
@@ -857,8 +614,45 @@ No final, o app já consegue salvar ações, registrar quantidade de cotas, calc
 https://chatgpt.com/c/69f498b4-a660-832a-b0d7-66c853224a61
 Midia: MessageMediaWebPage
 
-</pre></div>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div>
-</body>
-</html>
+</pre></div>  <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

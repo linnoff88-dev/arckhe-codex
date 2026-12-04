@@ -1,68 +1,37 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Equipe Marketing AgenteMKTcx — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p,.wrap li{margin:.6rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
-.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}
-.card:hover{border-color:#6C67BD}
-.card h2{color:#6C67BD;font-size:1rem;margin-bottom:.4rem}
-.card p{color:#9a97a8;font-size:.85rem}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>Equipe Marketing AgenteMKTcx</h1><p>topicos — ARCKHÉ AI</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div>
-<div class="wrap"><h1>Equipe Marketing AgenteMKTcx</h1>
-<p>> Tópico 991 · 7 mensagens úteis de 22 totais</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>correta</p>
-<ul>
-<li>registrar atividade no log</li>
-<li>avisar se faltar informação</li>
-</ul>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Equipe Marketing AgenteMKTcx — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:.5rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap li,.wrap p{margin:.6rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}.card:hover{border-color:#6c67bd}.card h2{color:#6c67bd;font-size:1rem;margin-bottom:.4rem}.card p{color:#9a97a8;font-size:.85rem}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>Equipe Marketing AgenteMKTcx</h1><p>topicos — ARCKHÉ AI</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div> <div class="wrap"><h1>Equipe Marketing AgenteMKTcx</h1> <p>> Tópico 991 · 7 mensagens úteis de 22 totais</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>correta</p> <ul> <li>registrar atividade no log</li> <li>avisar se faltar informação</li> </ul> <pre>
 
-</pre>
-<p>O jeito certo é pensar as<strong>sim: primeiro você configura os arquivos do sistema, depois usa prompts de tarefa para mandar cada agente traba</strong>lhar. O Campaign Manager é usado quando você quer que ele coordene todos juntos.</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>Você usa assim: <strong>entra no Codex, cria um projeto, cola um prompt mestre pedindo para ele criar os arquivos do sistema, depois manda tarefas para cada agente.</strong></p>
-<p>Pelo tutorial, o fluxo seria este:</p>
-<h3>1. Criar o projeto</h3>
-<p>No Codex, crie um projeto novo chamado, por exemplo:</p>
-<p><strong>Marketing Team</strong></p>
-<p>O Codex é feito para trabalhar com agentes, projetos e tarefas em paralelo, funcionando como um “centro de comando” para fluxos de trabalho com IA.</p>
-<h3>2. Primeiro prompt: criar a estrutura principal</h3>
-<p>Cole um prompt pedindo para o Codex criar o arquivo <code>agent.md</code>.</p>
-<p>Use algo assim:</p>
-<pre>
+</pre> <p>O jeito certo é pensar as<strong>sim: primeiro você configura os arquivos do sistema, depois usa prompts de tarefa para mandar cada agente traba</strong>lhar. O Campaign Manager é usado quando você quer que ele coordene todos juntos.</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>Você usa assim: <strong>entra no Codex, cria um projeto, cola um prompt mestre pedindo para ele criar os arquivos do sistema, depois manda tarefas para cada agente.</strong></p> <p>Pelo tutorial, o fluxo seria este:</p> <h3>1. Criar o projeto</h3> <p>No Codex, crie um projeto novo chamado, por exemplo:</p> <p><strong>Marketing Team</strong></p> <p>O Codex é feito para trabalhar com agentes, projetos e tarefas em paralelo, funcionando como um “centro de comando” para fluxos de trabalho com IA.</p> <h3>2. Primeiro prompt: criar a estrutura principal</h3> <p>Cole um prompt pedindo para o Codex criar o arquivo <code>agent.md</code>.</p> <p>Use algo assim:</p> <pre>
 
 Este projeto terá 5 agentes:
 
@@ -90,25 +59,7 @@ Esse é o prompt que cria a “base” do sistema.
 
 Depois, peça para ele criar o `brand.md`:
 
-</pre>
-<p>Inclua:</p>
-<ul>
-<li>nome da marca</li>
-<li>público-alvo</li>
-<li>tom de voz</li>
-<li>posicionamento</li>
-<li>promessa principal</li>
-<li>diferenciais</li>
-<li>temas de conteúdo</li>
-<li>palavras que devem ser usadas</li>
-<li>palavras que devem ser evitadas</li>
-<li>canais principais de marketing</li>
-<li>metas de campanha<code>`</code></li>
-</ul>
-<p>Depois você pode editar esse arquivo com os dados reais da sua marca.</p>
-<h3>4. Criar cada agente</h3>
-<p>Depois você cola um prompt para cada agente. Exemplo para o <strong>Research Agent</strong>:</p>
-<pre>
+</pre> <p>Inclua:</p> <ul> <li>nome da marca</li> <li>público-alvo</li> <li>tom de voz</li> <li>posicionamento</li> <li>promessa principal</li> <li>diferenciais</li> <li>temas de conteúdo</li> <li>palavras que devem ser usadas</li> <li>palavras que devem ser evitadas</li> <li>canais principais de marketing</li> <li>metas de campanha<code>`</code></li> </ul> <p>Depois você pode editar esse arquivo com os dados reais da sua marca.</p> <h3>4. Criar cada agente</h3> <p>Depois você cola um prompt para cada agente. Exemplo para o <strong>Research Agent</strong>:</p> <pre>
 
 Este agente deve ser responsável por:
 - pesquisar concorrentes
@@ -133,17 +84,7 @@ A lógica é repetir isso para os outros agentes: estratégia, copy, dados e ger
 
 Depois de criar tudo, você começa a usar com tarefas práticas. Por exemplo:
 
-</pre>
-<p>Objetivo:</p>
-<p>Entender posicionamento, mensagens principais, ofertas, diferenciais e oportunidades.</p>
-<p>Entregáveis:</p>
-<p>1. Relatório resumido em Markdown</p>
-<p>2. Tabela comparativa dos concorrentes</p>
-<p>3. Apresentação com pelo menos 8 slides</p>
-<p>Salve tudo em /output/research.<code>`</code></p>
-<h3>6. Prompt para o Campaign Manager coordenar tudo</h3>
-<p>Quando quiser que o sistema rode como equipe, use o gerente:</p>
-<pre>
+</pre> <p>Objetivo:</p> <p>Entender posicionamento, mensagens principais, ofertas, diferenciais e oportunidades.</p> <p>Entregáveis:</p> <p>1. Relatório resumido em Markdown</p> <p>2. Tabela comparativa dos concorrentes</p> <p>3. Apresentação com pelo menos 8 slides</p> <p>Salve tudo em /output/research.<code>`</code></p> <h3>6. Prompt para o Campaign Manager coordenar tudo</h3> <p>Quando quiser que o sistema rode como equipe, use o gerente:</p> <pre>
 
 Objetivo da campanha:
 [EXPLIQUE O OBJETIVO]
@@ -162,122 +103,45 @@ Salve o relatório final em /output/campaign_manager.```
 
 ### Modelo simples para você copiar sempre
 
-</pre>
-<p>Agente: [nome do agente]</p>
-<p>Tarefa:</p>
-<p>[explique o que você quer]</p>
-<p>Contexto:</p>
-<p>[marca, produto, público, campanha, objetivo]</p>
-<p>Entradas:</p>
-<p>[arquivos que ele deve ler, como brand.md ou relatórios anteriores]</p>
-<p>Entregáveis:</p>
-<p>[lista dos arquivos que você quer receber]</p>
-<p>Pasta de saída:</p>
-<p>[/output/nome_do_agente]</p>
-<p>Regras:</p>
-<ul>
-<li>manter o tom da marca</li>
-<li>salvar tudo na pasta</li>
-</ul>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>O sistema deixa/cria vários <strong>arquivos organizados dentro do projeto</strong>, cada um com uma função específica:</p>
-<p><strong>1. <code>agent.md</code></strong></p>
-<p>É o arquivo principal do projeto. Ele funciona como a “fonte da verdade” da equipe de agentes. Nele ficam definidos os 5 agentes, o papel de cada um, os caminhos dos arquivos, as dependências, a estrutura de pastas e as regras de orquestração.</p>
-<p><strong>2. <code>brand.md</code></strong></p>
-<p>É o arquivo com as informações da marca: nome, público, tom de voz, posicionamento, temas e tudo que os agentes precisam saber antes de produzir qualquer coisa. Quanto mais contexto tiver nesse arquivo, melhor os agentes trabalham.</p>
-<p><strong>3. Arquivos <code>SKILL.md</code> de cada agente</strong></p>
-<p>Cada agente recebe seu próprio arquivo de habilidade. Esses arquivos explicam como cada agente deve trabalhar, quais ferramentas usar, quais entregas produzir, onde salvar os resultados e como lidar com erros.</p>
-<p><strong>4. Pasta <code></strong><strong>/output</strong><strong></code></strong></p>
-<p>Todos os resultados gerados pelos agentes são salvos dentro dessa pasta. Cada agente tem sua própria subpasta para evitar bagunça ou arquivos sobrescritos.</p>
-<p><strong>5. Arquivos gerados pelo Research Agent</strong></p>
-<p>Ele cria uma apresentação de análise de concorrentes e um documento com o resumo da pesquisa. Também pode capturar screenshots dos sites analisados.</p>
-<p><strong>6. Arquivos gerados pelo Content Strategy Agent</strong></p>
-<p>Ele cria uma planilha de calendário de conteúdo e um documento curto explicando a estratégia por trás do calendário.</p>
-<p><strong>7. Arquivos gerados pelo Data Analysis Agent</strong></p>
-<p>Ele gera dashboards, gráficos e um relatório de performance com os principais gaps e prioridades baseadas em dados.</p>
-<p><strong>8. Arquivo gerado pelo Creative Copy Agent</strong></p>
-<p>Ele cria um arquivo em Markdown com as legendas, chamadas, CTAs e hashtags para os posts da campanha.</p>
-<p><strong>9. Relatório final do Campaign Manager</strong></p>
-<p>No final, o agente gerente verifica se todos os arquivos existem, faz uma revisão de qualidade, aponta erros ou inconsistências e gera um relatório final da campanha com os caminhos exatos de cada arquivo.</p>
-<p>Em resumo: O Codex monta uma estrutura completa de arquivos para a operação funcionar sozinha: arquivos de configuração, arquivos da marca, arquivos de habilidades dos agentes, pastas de saída e relatórios finais prontos para usar.</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>Resultado final do sistema**</p>
-<p>O fluxo cria uma equipe de marketing com IA composta por pesquisa, estratégia, copy, dados e coordenação de campanha, tudo funcionando de forma integrada.</p>
-<p><strong>22. Principal mensagem do vídeo</strong></p>
-<p>O Codex pode ser usado para montar uma equipe de marketing autônoma, capaz de reduzir carga semanal de trabalho, gerar entregáveis prontos e coordenar campanhas completas sem exigir que o usuário seja desenvolvedor.</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p><strong>1. Atualização do Codex</strong></p>
-<p>O Codex deixou de ser apenas uma ferramenta de programação e passou a funcionar como uma plataforma para criar fluxos de trabalho com múltiplos agentes de IA.</p>
-<p><strong>2. Codex como força de trabalho autônoma</strong></p>
-<p>Ele pode executar vários agentes em paralelo, controlar tarefas, operar com ferramentas externas, agendar trabalhos por dias ou semanas e organizar entregáveis automaticamente.</p>
-<p><strong>3. Comparação com Claude Opus 4.7</strong></p>
-<p>O texto aponta que o Claude Opus 4.7 pode gerar até 35% mais tokens para o mesmo texto de entrada, aumentando o custo real por solicitação e podendo limitar fluxos longos de trabalho.</p>
-<p><strong>4. Vantagem prática do Codex</strong></p>
-<p>O Codex é apresentado como uma alternativa mais eficiente para fluxos de agentes, pois permite múltiplos agentes, integração com mais de 90 plugins e automação de tarefas sem reconstruir tudo do zero.</p>
-<p><strong>5. Criação do projeto no Codex</strong></p>
-<p>O tutorial começa criando um novo projeto chamado “Marketing Team”, que funciona como o espaço central onde todos os agentes, arquivos, saídas e fluxos serão organizados.</p>
-<p><strong>6. Configurações iniciais</strong></p>
-<p>São explicadas opções como permissões de execução, nível de inteligência do modelo e controle de custos. A recomendação é manter permissões no modo padrão para revisar ações importantes antes da execução.</p>
-<p><strong>7. Arquivo <code>agent.md</code></strong></p>
-<p>Esse arquivo funciona como a fonte principal do sistema. Ele define a arquitetura dos agentes, suas responsabilidades, caminhos dos arquivos, regras de orquestração, dependências e estrutura de pastas.</p>
-<p><strong>8. Estrutura de saída</strong></p>
-<p>Cada agente salva seus resultados em uma subpasta específica dentro de <code>/output</code>, evitando sobreposição de arquivos e mantendo o projeto organizado.</p>
-<p><strong>9. Arquivo <code>brand.md</code></strong></p>
-<p>Esse arquivo contém as informações da marca: nome, público, tom de voz, posicionamento, temas e contexto. Quanto mais completo ele for, melhor será o desempenho dos agentes.</p>
-<p><strong>10. Research Agent</strong></p>
-<p>O agente de pesquisa coleta informações ao vivo, acessa sites, captura screenshots, analisa concorrentes e entrega relatórios e apresentações estruturadas.</p>
-<p><strong>11. Teste do Research Agent</strong></p>
-<p>O exemplo usado foi uma análise competitiva para uma marca fictícia de flores antes do Dia das Mães, incluindo concorrentes, preços, mensagens, posicionamento, apresentação e relatório escrito.</p>
-<p><strong>12. Content Strategy Agent</strong></p>
-<p>Esse agente transforma pesquisas em estratégia. Ele cria calendários de conteúdo, frameworks de mensagem, briefings criativos e planos para canais como Instagram.</p>
-<p><strong>13. Teste do Content Strategy Agent</strong></p>
-<p>Foi criado um calendário de duas semanas para uma campanha de Dia das Mães, com formatos como Reels, carrosséis e posts estáticos, incluindo tema, gancho, CTA e observações visuais.</p>
-<p><strong>14. Data Analysis Agent</strong></p>
-<p>Esse agente transforma métricas em gráficos, relatórios e prioridades de ação. Ele usa dados de desempenho para identificar lacunas e sugerir próximos passos.</p>
-<p><strong>15. Teste do Data Analysis Agent</strong></p>
-<p>Foi criado um painel comparando métricas atuais com metas de 12 meses, além de um relatório com os maiores gaps e prioridades baseadas em dados.</p>
-<p><strong>16. Creative Copy Agent</strong></p>
-<p>Esse é o agente responsável pelos textos. Ele cria legendas, anúncios, e-mails, SMS, descrições de produto e outros conteúdos seguindo o tom e as regras da marca.</p>
-<p><strong>17. Teste do Creative Copy Agent</strong></p>
-<p>O agente escreveu legendas para os primeiros posts do calendário, cada uma com gancho, CTA e hashtags relevantes, mantendo coerência com a campanha.</p>
-<p><strong>18. Campaign Manager Agent</strong></p>
-<p>Esse é o orquestrador do sistema. Ele lê o briefing, cria o manifesto de tarefas, delega atividades para os outros agentes, acompanha entregas, faz QA e gera o relatório final.</p>
-<p><strong>19. Teste do Campaign Manager Agent</strong></p>
-<p>O agente verificou se todos os arquivos foram entregues, revisou a consistência da marca, identificou problemas e reuniu tudo em um relatório final da campanha.</p>
-<p><strong>20. Controle de qualidade</strong></p>
-<p>O sistema não apenas executa tarefas, mas também registra falhas, inconsistências, bloqueios de sites e possíveis problemas de marca ou linguagem.</p>
-<p>**21.</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>Construa uma equipe completa de marketing com IA dentro do Codex</p>
-<p>A atualização mais recente do Codex, da OpenAI, muda tudo.</p>
-<p>Ele não é mais apenas um assistente de programação.</p>
-<p>Agora, o Codex pode executar múltiplos agentes de IA em paralelo, conectar-se a mais de 90 ferramentas como Slack, Gmail, Notion e Microsoft Suite, e até agendar trabalhos de forma autônoma ao longo de dias ou semanas.</p>
-<p>Neste tutorial, eu mostro como construir uma equipe completa de marketing com IA dentro do Codex:</p>
-<p>• Agente de Pesquisa</p>
-<p>• Agente de Estratégia de Conteúdo</p>
-<p>• Agente de Copy Criativa</p>
-<p>• Agente de Análise de Dados</p>
-<p>• Orquestrador de Campanhas</p>
-<p>Todos trabalhando juntos em um único fluxo autônomo.</p>
-<p>Construímos todo o sistema passo a passo:</p>
-<p>→ Arquitetura dos agentes</p>
-<p>→ Orquestração do fluxo de trabalho</p>
-<p>→ Pesquisa ao vivo de concorrentes</p>
-<p>→ Calendários de conteúdo</p>
-<p>→ Dashboards de KPIs</p>
-<p>→ Copy de marketing gerada por IA</p>
-<p>→ QA de campanhas + relatórios</p>
-<p>E a melhor parte: você <strong>não precisa ser desenvolvedor</strong> para implementar isso.</p>
-<p>Este é um dos sistemas autônomos de IA mais práticos que já construí até agora.</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-05-23</p>
-<p>https://chatgpt.com/c/6a11ecf7-01e8-8327-ac84-1dac2fa4a724</p>
-<p>Midia: MessageMediaWebPage</p></div>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div>
-</body>
-</html>
+</pre> <p>Agente: [nome do agente]</p> <p>Tarefa:</p> <p>[explique o que você quer]</p> <p>Contexto:</p> <p>[marca, produto, público, campanha, objetivo]</p> <p>Entradas:</p> <p>[arquivos que ele deve ler, como brand.md ou relatórios anteriores]</p> <p>Entregáveis:</p> <p>[lista dos arquivos que você quer receber]</p> <p>Pasta de saída:</p> <p>[/output/nome_do_agente]</p> <p>Regras:</p> <ul> <li>manter o tom da marca</li> <li>salvar tudo na pasta</li> </ul> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>O sistema deixa/cria vários <strong>arquivos organizados dentro do projeto</strong>, cada um com uma função específica:</p> <p><strong>1. <code>agent.md</code></strong></p> <p>É o arquivo principal do projeto. Ele funciona como a “fonte da verdade” da equipe de agentes. Nele ficam definidos os 5 agentes, o papel de cada um, os caminhos dos arquivos, as dependências, a estrutura de pastas e as regras de orquestração.</p> <p><strong>2. <code>brand.md</code></strong></p> <p>É o arquivo com as informações da marca: nome, público, tom de voz, posicionamento, temas e tudo que os agentes precisam saber antes de produzir qualquer coisa. Quanto mais contexto tiver nesse arquivo, melhor os agentes trabalham.</p> <p><strong>3. Arquivos <code>SKILL.md</code> de cada agente</strong></p> <p>Cada agente recebe seu próprio arquivo de habilidade. Esses arquivos explicam como cada agente deve trabalhar, quais ferramentas usar, quais entregas produzir, onde salvar os resultados e como lidar com erros.</p> <p><strong>4. Pasta <code></code></strong><strong>/output</strong><strong></strong></p> <p>Todos os resultados gerados pelos agentes são salvos dentro dessa pasta. Cada agente tem sua própria subpasta para evitar bagunça ou arquivos sobrescritos.</p> <p><strong>5. Arquivos gerados pelo Research Agent</strong></p> <p>Ele cria uma apresentação de análise de concorrentes e um documento com o resumo da pesquisa. Também pode capturar screenshots dos sites analisados.</p> <p><strong>6. Arquivos gerados pelo Content Strategy Agent</strong></p> <p>Ele cria uma planilha de calendário de conteúdo e um documento curto explicando a estratégia por trás do calendário.</p> <p><strong>7. Arquivos gerados pelo Data Analysis Agent</strong></p> <p>Ele gera dashboards, gráficos e um relatório de performance com os principais gaps e prioridades baseadas em dados.</p> <p><strong>8. Arquivo gerado pelo Creative Copy Agent</strong></p> <p>Ele cria um arquivo em Markdown com as legendas, chamadas, CTAs e hashtags para os posts da campanha.</p> <p><strong>9. Relatório final do Campaign Manager</strong></p> <p>No final, o agente gerente verifica se todos os arquivos existem, faz uma revisão de qualidade, aponta erros ou inconsistências e gera um relatório final da campanha com os caminhos exatos de cada arquivo.</p> <p>Em resumo: O Codex monta uma estrutura completa de arquivos para a operação funcionar sozinha: arquivos de configuração, arquivos da marca, arquivos de habilidades dos agentes, pastas de saída e relatórios finais prontos para usar.</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>Resultado final do sistema**</p> <p>O fluxo cria uma equipe de marketing com IA composta por pesquisa, estratégia, copy, dados e coordenação de campanha, tudo funcionando de forma integrada.</p> <p><strong>22. Principal mensagem do vídeo</strong></p> <p>O Codex pode ser usado para montar uma equipe de marketing autônoma, capaz de reduzir carga semanal de trabalho, gerar entregáveis prontos e coordenar campanhas completas sem exigir que o usuário seja desenvolvedor.</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p><strong>1. Atualização do Codex</strong></p> <p>O Codex deixou de ser apenas uma ferramenta de programação e passou a funcionar como uma plataforma para criar fluxos de trabalho com múltiplos agentes de IA.</p> <p><strong>2. Codex como força de trabalho autônoma</strong></p> <p>Ele pode executar vários agentes em paralelo, controlar tarefas, operar com ferramentas externas, agendar trabalhos por dias ou semanas e organizar entregáveis automaticamente.</p> <p><strong>3. Comparação com Claude Opus 4.7</strong></p> <p>O texto aponta que o Claude Opus 4.7 pode gerar até 35% mais tokens para o mesmo texto de entrada, aumentando o custo real por solicitação e podendo limitar fluxos longos de trabalho.</p> <p><strong>4. Vantagem prática do Codex</strong></p> <p>O Codex é apresentado como uma alternativa mais eficiente para fluxos de agentes, pois permite múltiplos agentes, integração com mais de 90 plugins e automação de tarefas sem reconstruir tudo do zero.</p> <p><strong>5. Criação do projeto no Codex</strong></p> <p>O tutorial começa criando um novo projeto chamado “Marketing Team”, que funciona como o espaço central onde todos os agentes, arquivos, saídas e fluxos serão organizados.</p> <p><strong>6. Configurações iniciais</strong></p> <p>São explicadas opções como permissões de execução, nível de inteligência do modelo e controle de custos. A recomendação é manter permissões no modo padrão para revisar ações importantes antes da execução.</p> <p><strong>7. Arquivo <code>agent.md</code></strong></p> <p>Esse arquivo funciona como a fonte principal do sistema. Ele define a arquitetura dos agentes, suas responsabilidades, caminhos dos arquivos, regras de orquestração, dependências e estrutura de pastas.</p> <p><strong>8. Estrutura de saída</strong></p> <p>Cada agente salva seus resultados em uma subpasta específica dentro de <code>/output</code>, evitando sobreposição de arquivos e mantendo o projeto organizado.</p> <p><strong>9. Arquivo <code>brand.md</code></strong></p> <p>Esse arquivo contém as informações da marca: nome, público, tom de voz, posicionamento, temas e contexto. Quanto mais completo ele for, melhor será o desempenho dos agentes.</p> <p><strong>10. Research Agent</strong></p> <p>O agente de pesquisa coleta informações ao vivo, acessa sites, captura screenshots, analisa concorrentes e entrega relatórios e apresentações estruturadas.</p> <p><strong>11. Teste do Research Agent</strong></p> <p>O exemplo usado foi uma análise competitiva para uma marca fictícia de flores antes do Dia das Mães, incluindo concorrentes, preços, mensagens, posicionamento, apresentação e relatório escrito.</p> <p><strong>12. Content Strategy Agent</strong></p> <p>Esse agente transforma pesquisas em estratégia. Ele cria calendários de conteúdo, frameworks de mensagem, briefings criativos e planos para canais como Instagram.</p> <p><strong>13. Teste do Content Strategy Agent</strong></p> <p>Foi criado um calendário de duas semanas para uma campanha de Dia das Mães, com formatos como Reels, carrosséis e posts estáticos, incluindo tema, gancho, CTA e observações visuais.</p> <p><strong>14. Data Analysis Agent</strong></p> <p>Esse agente transforma métricas em gráficos, relatórios e prioridades de ação. Ele usa dados de desempenho para identificar lacunas e sugerir próximos passos.</p> <p><strong>15. Teste do Data Analysis Agent</strong></p> <p>Foi criado um painel comparando métricas atuais com metas de 12 meses, além de um relatório com os maiores gaps e prioridades baseadas em dados.</p> <p><strong>16. Creative Copy Agent</strong></p> <p>Esse é o agente responsável pelos textos. Ele cria legendas, anúncios, e-mails, SMS, descrições de produto e outros conteúdos seguindo o tom e as regras da marca.</p> <p><strong>17. Teste do Creative Copy Agent</strong></p> <p>O agente escreveu legendas para os primeiros posts do calendário, cada uma com gancho, CTA e hashtags relevantes, mantendo coerência com a campanha.</p> <p><strong>18. Campaign Manager Agent</strong></p> <p>Esse é o orquestrador do sistema. Ele lê o briefing, cria o manifesto de tarefas, delega atividades para os outros agentes, acompanha entregas, faz QA e gera o relatório final.</p> <p><strong>19. Teste do Campaign Manager Agent</strong></p> <p>O agente verificou se todos os arquivos foram entregues, revisou a consistência da marca, identificou problemas e reuniu tudo em um relatório final da campanha.</p> <p><strong>20. Controle de qualidade</strong></p> <p>O sistema não apenas executa tarefas, mas também registra falhas, inconsistências, bloqueios de sites e possíveis problemas de marca ou linguagem.</p> <p>**21.</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>Construa uma equipe completa de marketing com IA dentro do Codex</p> <p>A atualização mais recente do Codex, da OpenAI, muda tudo.</p> <p>Ele não é mais apenas um assistente de programação.</p> <p>Agora, o Codex pode executar múltiplos agentes de IA em paralelo, conectar-se a mais de 90 ferramentas como Slack, Gmail, Notion e Microsoft Suite, e até agendar trabalhos de forma autônoma ao longo de dias ou semanas.</p> <p>Neste tutorial, eu mostro como construir uma equipe completa de marketing com IA dentro do Codex:</p> <p>• Agente de Pesquisa</p> <p>• Agente de Estratégia de Conteúdo</p> <p>• Agente de Copy Criativa</p> <p>• Agente de Análise de Dados</p> <p>• Orquestrador de Campanhas</p> <p>Todos trabalhando juntos em um único fluxo autônomo.</p> <p>Construímos todo o sistema passo a passo:</p> <p>→ Arquitetura dos agentes</p> <p>→ Orquestração do fluxo de trabalho</p> <p>→ Pesquisa ao vivo de concorrentes</p> <p>→ Calendários de conteúdo</p> <p>→ Dashboards de KPIs</p> <p>→ Copy de marketing gerada por IA</p> <p>→ QA de campanhas + relatórios</p> <p>E a melhor parte: você <strong>não precisa ser desenvolvedor</strong> para implementar isso.</p> <p>Este é um dos sistemas autônomos de IA mais práticos que já construí até agora.</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-05-23</p> <p>https://chatgpt.com/c/6a11ecf7-01e8-8327-ac84-1dac2fa4a724</p> <p>Midia: MessageMediaWebPage</p></div>  <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 

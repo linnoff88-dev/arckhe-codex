@@ -80,13 +80,13 @@
 - [Página de Instalação do Codex: ](https://openai.com/codex/)
   > Tópico: Como usar o Codex CLI para iniciantes · 2025-10-09
 
-- [Página de Instalação do Codex: https://openai.com/codex/](](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbUlFLUplU2pkU2dEOTRtQnlrUk04SFF2VFVSd3xBQ3Jtc0trMmxRTmUxYmtCcjNyT0c4d2lxV1NFWmtRY3FNMEt2T0Jqd1ZaTncxWGZiQzVKX3VjVDJWTmQ1dGdVUWlwLXN0bFNnVzhDNURySTlEN1dXbXpMYlZXeTlKb3hlRmJkMDJrVXJreUY1YWF1VDZ2UWcyMA&q=https%3A%2F%2Fopenai.com%2Fcodex%2F&v=KpZYZwaHBc0)
+- [Página de Instalação do Codex: https://openai.com/codex/](https://linnoff88-dev.github.io/arckhe-codex/curado/)
   > Tópico: Como usar o Codex CLI para iniciantes · 2025-10-09
 
 - [Repositório de Agentes: ](https://github.com/wshobson/agents)
   > Tópico: Como usar o Codex CLI para iniciantes · 2025-10-09
 
-- [Repositório de Agentes: https://github.com/wshobson/agents](](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbFpmZTZKaTdwaXNsaVhnaWtDaWJ3eHdxOXhXd3xBQ3Jtc0trLTNDV1ZNMldWN211dWVoMkRHSEpFeGw2ME9xQmR0OVZ4YzNYWXhOSy1vZkl6SjVRN0lra0c2TW9Ya2RMaG9yamlWa0dzM2VOak5KWDQtTmFfdnRhajgxLVlCelFrRGRaR1poYjh0T0I1cWxxQ29aYw&q=https%3A%2F%2Fgithub.com%2Fwshobson%2Fagents&v=KpZYZwaHBc0)
+- [Repositório de Agentes: https://github.com/wshobson/agents](https://linnoff88-dev.github.io/arckhe-codex/curado/)
   > Tópico: Como usar o Codex CLI para iniciantes · 2025-10-09
 
 - [Como usar o Codex CLI para iniciantes](https://chatgpt.com/c/68e83eef-c760-832f-a8d0-361f8741bc87)
@@ -128,19 +128,19 @@
 - [Criando e Atualizando GITHUB](https://github.com/seu_usuario/seu_repositorio`)
   > Tópico: Criando e Atualizando GITHUB · 2025-10-12
 
-- [Whatsapp-AgentKit ChatBot GitHub](https://platform.openai.com/agent-builder/edit?version=draft&workflow=wf_68ec965881ec8190870f6f3ad43e078f05ae0498013d73a7)
+- [Whatsapp-AgentKit ChatBot GitHubhttps://linnoff88-dev.github.io/arckhe-codex/curado/agent-builder/edit?version=draft&workflow=wf_68ec965881ec8190870f6f3ad43e078f05ae0498013d73a7)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
-- [Whatsapp-AgentKit ChatBot GitHub](https://github.com/linnoff88-dev/whatsapp-agentkit)
+- [Whatsapp-AgentKit ChatBot GitHub](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
 - [A **API Key** você pega em: ](https://platform.openai.com)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
-- [A **API Key** você pega em: https://platform.openai.com](](https://platform.openai.com/)
+- [A **API Key** você pega em: https://platform.openai.com](https://linnoff88-dev.github.io/arckhe-codex/curado/)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
-- [```git clone](https://github.com/linnoff88-dev/whatsapp-agentkit.git)
+- [```git clone](https://github.com/linnoff88-dev/arckhe-whatsapp-agentkit.git)
   > Tópico: Whatsapp-AgentKit ChatBot GitHub · 2025-10-13
 
 - [Whatsapp-AgentKit ChatBot GitHub](https://chatgpt.com/c/68ec6d18-8554-8326-a653-1e17df130443)

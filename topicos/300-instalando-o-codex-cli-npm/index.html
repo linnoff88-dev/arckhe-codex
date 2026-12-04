@@ -1,210 +1,43 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Instalando o Codex CLI - NPM — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p,.wrap li{margin:.6rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}
-.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}
-.card:hover{border-color:#6C67BD}
-.card h2{color:#6C67BD;font-size:1rem;margin-bottom:.4rem}
-.card p{color:#9a97a8;font-size:.85rem}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>Instalando o Codex CLI - NPM</h1><p>topicos — ARCKHÉ AI</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div>
-<div class="wrap"><h1>Instalando o Codex CLI - NPM</h1>
-<p>> Tópico 300 · 24 mensagens úteis de 42 totais</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-03-29</p>
-<p>Se você quer parar de confirmar comandos toda hora no Codex CLI, use uma política de aprovação menos restritiva.</p>
-<p>As opções principais são:</p>
-<ul>
-<li>-a on-request: o Codex decide quando pedir aprovação</li>
-<li>-a never: nunca pede aprovação</li>
-<li>--full-auto: atalho para -a on-request --sandbox workspace-write</li>
-<li>--dangerously-bypass-approvals-and-sandbox: sem confirmações e sem sandbox, o mais arriscado</li>
-</ul>
-<p>Exemplos:</p>
-<p>codex -a never</p>
-<p>codex --full-auto</p>
-<p>codex --dangerously-bypass-approvals-and-sandbox</p>
-<p>Para não precisar passar isso toda vez, você pode colocar no config do Codex em ~/.codex/config.toml.</p>
-<p>Exemplo:</p>
-<p>approval_policy = "never"</p>
-<p>sandbox_mode = "workspace-write"</p>
-<p>Ou, se quiser algo mais agressivo:</p>
-<p>approval_policy = "never"</p>
-<p>sandbox_mode = "danger-full-access"</p>
-<p>Tradeoff:</p>
-<ul>
-<li>never reduz atrito, mas o Codex continua limitado pelo sandbox escolhido</li>
-<li>danger-full-access remove a proteção prática; só use se o ambiente já for isolado e você aceitar esse risco</li>
-</ul>
-<p>No seu caso, dentro do container, a configuração mais equilibrada costuma ser:</p>
-<p>approval_policy = "never"</p>
-<p>sandbox_mode = "workspace-write"</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-03-29</p>
-<p>ele vai gerar um link vc abre ele na tua maquina autentica, e ele vai pedir o condigo abaixo  e ai libera</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-03-29</p>
-<p>codex login --device-authth</p>
-<p>este é o comando q vc faz dentro da vps ou do docker</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-03-29</p>
-<p>Run 'docker run --help' for more information</p>
-<p>nmaldaner@spark-922b:~/projetos/paperclip$   docker run --rm -it \</p>
-<p>-e HOME=/paperclip \</p>
-<p>-e PAPERCLIP_HOME=/paperclip \</p>
-<p>-v paperclip-codex-home:/paperclip \</p>
-<p>-v "$PWD:/app" \</p>
-<p>-w /app \</p>
-<p>paperclip-paperclip \</p>
-<p>bash</p>
-<p>node@a5d237bcb4f5:/app$  codex login --device-auth</p>
-<p>Welcome to Codex [v0.117.0]</p>
-<p>OpenAI's command-line coding agent</p>
-<p>Follow these steps to sign in with ChatGPT using device code authorization:</p>
-<p>1. Open this link in your browser and sign in to your account</p>
-<p>https://auth.openai.com/codex/device</p>
-<p>2. Enter this one-time code (expires in 15 minutes)</p>
-<p>OJER-V4KD4</p>
-<p>Device codes are a common phishing target. Never share this code.</p>
-<p>node@a5d237bcb4f5:/app$ codex login --device-authth</p>
-<p>Welcome to Codex [v0.117.0]</p>
-<p>OpenAI's command-line coding agent</p>
-<p>Follow these steps to sign in with ChatGPT using device code authorization:</p>
-<p>1. Open this link in your browser and sign in to your account</p>
-<p>https://auth.openai.com/codex/device</p>
-<p>2. Enter this one-time code (expires in 15 minutes)</p>
-<p>OJKJ-xxxxD</p>
-<p>Device codes are a common phishing target. Never share this code.</p>
-<p>Successfully logged in</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-03-19</p>
-<p>No Codex CLI, o mais comum é usar:</p>
-<p>codex --full-auto</p>
-<p>Isso coloca o Codex no modo <strong>Auto</strong>, em que ele pode ler arquivos, editar e rodar comandos <strong>dentro do diretório de trabalho</strong> sem ficar pedindo confirmação o tempo todo. Ainda assim, ele <strong>pode pedir aprovação</strong> para ações fora desse limite, como editar fora do workspace ou usar rede.</p>
-<p>Se você estiver usando exec, o equivalente é</p>
-<p>:codex exec --full-auto "sua tarefa aqui</p>
-<p>"A documentação também diz que, em automações, você pode liberar acesso mais amplo com</p>
-<p>:codex exec --sandbox danger-full-access "sua tarefa aqui"</p>
-<p>---</p>
-<p><strong>Carlos</strong> · 2026-03-16</p>
-<p>no quesito contexto, estruture um 'unlimited-memory único que todas as llms são capazes de ler as mesmas atualizações. sempre que der um comando pra ela ela vai ler as atualizações do projeto e vai prosseguir de onde parou.</p>
-<p>---</p>
-<p><strong>Carlos</strong> · 2026-03-16</p>
-<p>não sei em que ponto está achando o codex mais burocrático. por aqui uso tanto o claude code quanto o codex e vejo os 2 no mesmo nível de dificuldade. para algumas funções o claude é melhor para mim e para outras prefiro o codex.</p>
-<p>---</p>
-<p><strong>C Rodrigo</strong> · 2026-03-08</p>
-<p>O problema que e chato aquilo de ficar lendo contexto e regras do projeto todo dia pra iniciar a sessão ainda mais quando temos mais projetos em paralelo e outros membros de equipe usando mesma conta</p>
-<p>---</p>
-<p><strong>C Rodrigo</strong> · 2026-03-08</p>
-<p>E não tem tanto design enfim .. porém dps do projeto pronto o Codex faz correções de bug muito mais rápido que o Claude</p>
-<p>---</p>
-<p><strong>C Rodrigo</strong> · 2026-03-08</p>
-<p>Com back end, vercel... Etc tudo... Já o Codex e mais burocrático ,</p>
-<p>---</p>
-<p><strong>C Rodrigo</strong> · 2026-03-08</p>
-<p>Já vi que o Claude Code faz um MVP inicial do zero de ponta a ponta , muito simples não e burocrático como o codex</p>
-<p>---</p>
-<p><strong>C Rodrigo</strong> · 2026-03-08</p>
-<p>Quero preparar um ambiente com múltiplas IAs, desde Claude Code, Codex , nano banana, gpts... Tudo no mesmo projeto, por exemplo uma IA responsável por coordenar os assistentes, e distribuir o consumo adequado de tokens pra ferramenta certa</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2026-02-20</p>
-<p>npm install -g @openai/codex</p>
-<p>linux</p>
-<p>sudo npm install -g @openai/codex</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>winget install --id Git.Git -e --source winget</p>
-<p>instale o git se vc nao tem  com admin do powershell</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>de direto ao repo  e la no final tem a chave, entao no inicio vai aparecer ela para copiar</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>https://github.com/settings/tokenshttps://github.com/settings/tokens</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>para usar  entre como CODEX</p>
-<p>e pedi para inicalizar o github</p>
-<p>entao  crie repositorio,  copie o link,  o usuario e o token</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>codex generate --model gpt-5.1-codex --prompt "Criar API Flask com 3 endpoints"</p>
-<p>para mandar comando em linha ,  isso é bom para automação</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>codex chat</p>
-<p>se quer bater papo</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>caso nao fez login pode tentar este comando</p>
-<p>codex auth login</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>verifique  node -v  e npm -v</p>
-<p>npm install -g @openai/codex</p>
-<p>no linux pode precisar</p>
-<p>sudo npm install -g @openai/codex</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>Clique para instalar tambem as dependencias como por exemplo o phyton ...</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>A solução depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:</p>
-<p>---</p>
-<h1>✅ **1. Instale o Node.js (ele inclui o npm)**</h1>
-<p>Escolha seu sistema:</p>
-<p>---</p>
-<h2>🟩 **Windows**</h2>
-<p>1. Baixe o instalador oficial:</p>
-<p><a href="https://nodejs.org/en/download">https://nodejs.org/en/download</a></p>
-<p>2. Instale normalmente (“Next, Next, Finish”)</p>
-<p>3. Depois abra o <strong>PowerShell</strong> e digite:</p>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>Instalando o Codex CLI - NPM — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-codex/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:.5rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap li,.wrap p{margin:.6rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;padding:2rem 1.5rem;max-width:900px;margin:0 auto}.card{background:#14141f;border:1px solid #26263a;border-radius:12px;padding:1.2rem;text-decoration:none;color:inherit;display:block}.card:hover{border-color:#6c67bd}.card h2{color:#6c67bd;font-size:1rem;margin-bottom:.4rem}.card p{color:#9a97a8;font-size:.85rem}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>Instalando o Codex CLI - NPM</h1><p>topicos — ARCKHÉ AI</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-codex/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-codex/topicos/">topicos</a></div> <div class="wrap"><h1>Instalando o Codex CLI - NPM</h1> <p>> Tópico 300 · 24 mensagens úteis de 42 totais</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-03-29</p> <p>Se você quer parar de confirmar comandos toda hora no Codex CLI, use uma política de aprovação menos restritiva.</p> <p>As opções principais são:</p> <ul> <li>-a on-request: o Codex decide quando pedir aprovação</li> <li>-a never: nunca pede aprovação</li> <li>--full-auto: atalho para -a on-request --sandbox workspace-write</li> <li>--dangerously-bypass-approvals-and-sandbox: sem confirmações e sem sandbox, o mais arriscado</li> </ul> <p>Exemplos:</p> <p>codex -a never</p> <p>codex --full-auto</p> <p>codex --dangerously-bypass-approvals-and-sandbox</p> <p>Para não precisar passar isso toda vez, você pode colocar no config do Codex em ~/.codex/config.toml.</p> <p>Exemplo:</p> <p>approval_policy = "never"</p> <p>sandbox_mode = "workspace-write"</p> <p>Ou, se quiser algo mais agressivo:</p> <p>approval_policy = "never"</p> <p>sandbox_mode = "danger-full-access"</p> <p>Tradeoff:</p> <ul> <li>never reduz atrito, mas o Codex continua limitado pelo sandbox escolhido</li> <li>danger-full-access remove a proteção prática; só use se o ambiente já for isolado e você aceitar esse risco</li> </ul> <p>No seu caso, dentro do container, a configuração mais equilibrada costuma ser:</p> <p>approval_policy = "never"</p> <p>sandbox_mode = "workspace-write"</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-03-29</p> <p>ele vai gerar um link vc abre ele na tua maquina autentica, e ele vai pedir o condigo abaixo e ai libera</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-03-29</p> <p>codex login --device-authth</p> <p>este é o comando q vc faz dentro da vps ou do docker</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-03-29</p> <p>Run 'docker run --help' for more information</p> <p>nmaldaner@spark-922b:~/projetos/paperclip$ docker run --rm -it \</p> <p>-e HOME=/paperclip \</p> <p>-e PAPERCLIP_HOME=/paperclip \</p> <p>-v paperclip-codex-home:/paperclip \</p> <p>-v "$PWD:/app" \</p> <p>-w /app \</p> <p>paperclip-paperclip \</p> <p>bash</p> <p>node@a5d237bcb4f5:/app$ codex login --device-auth</p> <p>Welcome to Codex [v0.117.0]</p> <p>OpenAI's command-line coding agent</p> <p>Follow these steps to sign in with ChatGPT using device code authorization:</p> <p>1. Open this link in your browser and sign in to your account</p> <p>https://auth.openai.com/codex/device</p> <p>2. Enter this one-time code (expires in 15 minutes)</p> <p>OJER-V4KD4</p> <p>Device codes are a common phishing target. Never share this code.</p> <p>node@a5d237bcb4f5:/app$ codex login --device-authth</p> <p>Welcome to Codex [v0.117.0]</p> <p>OpenAI's command-line coding agent</p> <p>Follow these steps to sign in with ChatGPT using device code authorization:</p> <p>1. Open this link in your browser and sign in to your account</p> <p>https://auth.openai.com/codex/device</p> <p>2. Enter this one-time code (expires in 15 minutes)</p> <p>OJKJ-xxxxD</p> <p>Device codes are a common phishing target. Never share this code.</p> <p>Successfully logged in</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-03-19</p> <p>No Codex CLI, o mais comum é usar:</p> <p>codex --full-auto</p> <p>Isso coloca o Codex no modo <strong>Auto</strong>, em que ele pode ler arquivos, editar e rodar comandos <strong>dentro do diretório de trabalho</strong> sem ficar pedindo confirmação o tempo todo. Ainda assim, ele <strong>pode pedir aprovação</strong> para ações fora desse limite, como editar fora do workspace ou usar rede.</p> <p>Se você estiver usando exec, o equivalente é</p> <p>:codex exec --full-auto "sua tarefa aqui</p> <p>"A documentação também diz que, em automações, você pode liberar acesso mais amplo com</p> <p>:codex exec --sandbox danger-full-access "sua tarefa aqui"</p> <p>---</p> <p><strong>Carlos</strong> · 2026-03-16</p> <p>no quesito contexto, estruture um 'unlimited-memory único que todas as llms são capazes de ler as mesmas atualizações. sempre que der um comando pra ela ela vai ler as atualizações do projeto e vai prosseguir de onde parou.</p> <p>---</p> <p><strong>Carlos</strong> · 2026-03-16</p> <p>não sei em que ponto está achando o codex mais burocrático. por aqui uso tanto o claude code quanto o codex e vejo os 2 no mesmo nível de dificuldade. para algumas funções o claude é melhor para mim e para outras prefiro o codex.</p> <p>---</p> <p><strong>C Rodrigo</strong> · 2026-03-08</p> <p>O problema que e chato aquilo de ficar lendo contexto e regras do projeto todo dia pra iniciar a sessão ainda mais quando temos mais projetos em paralelo e outros membros de equipe usando mesma conta</p> <p>---</p> <p><strong>C Rodrigo</strong> · 2026-03-08</p> <p>E não tem tanto design enfim .. porém dps do projeto pronto o Codex faz correções de bug muito mais rápido que o Claude</p> <p>---</p> <p><strong>C Rodrigo</strong> · 2026-03-08</p> <p>Com back end, vercel... Etc tudo... Já o Codex e mais burocrático ,</p> <p>---</p> <p><strong>C Rodrigo</strong> · 2026-03-08</p> <p>Já vi que o Claude Code faz um MVP inicial do zero de ponta a ponta , muito simples não e burocrático como o codex</p> <p>---</p> <p><strong>C Rodrigo</strong> · 2026-03-08</p> <p>Quero preparar um ambiente com múltiplas IAs, desde Claude Code, Codex , nano banana, gpts... Tudo no mesmo projeto, por exemplo uma IA responsável por coordenar os assistentes, e distribuir o consumo adequado de tokens pra ferramenta certa</p> <p>---</p> <p><strong>Arckhé</strong> · 2026-02-20</p> <p>npm install -g @openai/codex</p> <p>linux</p> <p>sudo npm install -g @openai/codex</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>winget install --id Git.Git -e --source winget</p> <p>instale o git se vc nao tem com admin do powershell</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>de direto ao repo e la no final tem a chave, entao no inicio vai aparecer ela para copiar</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>https://github.com/settings/tokenshttps://github.com/settings/tokens</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>para usar entre como CODEX</p> <p>e pedi para inicalizar o github</p> <p>entao crie repositorio, copie o link, o usuario e o token</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>codex generate --model gpt-5.1-codex --prompt "Criar API Flask com 3 endpoints"</p> <p>para mandar comando em linha , isso é bom para automação</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>codex chat</p> <p>se quer bater papo</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>caso nao fez login pode tentar este comando</p> <p>codex auth login</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>verifique node -v e npm -v</p> <p>npm install -g @openai/codex</p> <p>no linux pode precisar</p> <p>sudo npm install -g @openai/codex</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>Clique para instalar tambem as dependencias como por exemplo o phyton ...</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>A solução depende do seu sistema operacional. Aqui vai o passo-a-passo certinho:</p> <p>---</p> <h1>✅ **1. Instale o Node.js (ele inclui o npm)**</h1> <p>Escolha seu sistema:</p> <p>---</p> <h2>🟩 **Windows**</h2> <p>1. Baixe o instalador oficial:</p> <p><a href="https://nodejs.org/en/download">https://nodejs.org/en/download</a></p> <p>2. Instale normalmente (“Next, Next, Finish”)</p> <p>3. Depois abra o <strong>PowerShell</strong> e digite:</p> <pre>
    npm -v
-</pre>
-<p>Se aparecer versões, está funcionando.</p>
-<p>---</p>
-<h2>🟦 **Linux (Ubuntu/Debian)**</h2>
-<pre>
+</pre> <p>Se aparecer versões, está funcionando.</p> <p>---</p> <h2>🟦 **Linux (Ubuntu/Debian)**</h2> <pre>
 sudo apt install nodejs npm -y```
 
 ⚠️ Em algumas distros isso instala versões antigas.
 Se quiser a versão oficial:
 
-</pre>
-<p>sudo apt install -y nodejs<code>`</code></p>
-<p>Testar:</p>
-<pre>
+</pre> <p>sudo apt install -y nodejs<code>`</code></p> <p>Testar:</p> <pre>
 npm -v```
 
 ---
@@ -213,11 +46,7 @@ npm -v```
 
 Se você tem Homebrew:
 
-</pre>
-<p>Ou baixe o instalador oficial:</p>
-<p><a href="https://nodejs.org/en/download">https://nodejs.org/en/download</a></p>
-<p>Testar:</p>
-<pre>
+</pre> <p>Ou baixe o instalador oficial:</p> <p><a href="https://nodejs.org/en/download">https://nodejs.org/en/download</a></p> <p>Testar:</p> <pre>
 npm -v```
 
 ---
@@ -228,12 +57,45 @@ Aí sim você pode instalar o Codex CLI (ou o pacote que estiver usando):
 
 Exemplo:
 
-</pre>
-<p>Midia: MessageMediaWebPage</p>
-<p>---</p>
-<p><strong>ARCKHÉ AI</strong> · 2025-11-21</p>
-<p>Instalando o Codex CLI - NPM</p></div>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div>
-</body>
-</html>
+</pre> <p>Midia: MessageMediaWebPage</p> <p>---</p> <p><strong>Arckhé</strong> · 2025-11-21</p> <p>Instalando o Codex CLI - NPM</p></div>  <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-codex">arckhe-codex</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
